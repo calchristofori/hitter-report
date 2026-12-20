@@ -45,7 +45,7 @@ def digest(text):
 # --- what the stat sheet says ---
 
 def sheet_index(d):
-    """{(stat, pitch, hand, span): {"value", "percentile", "average", "rank", "group"}}"""
+    """{(stat, pitch, hand, span): {"value", "percentile", "average", "league", "rank", "group"}}"""
     season, index = str(d["season"]), {}
 
     def put(stat, pitch, hand, span, **facts):
@@ -60,6 +60,9 @@ def sheet_index(d):
     for hand, v in (d["by_hand"] or {}).items():
         hand = hand[3:]
         put("share_of_pa", "all", hand, season, value=v["share_of_pa"]["value"])
+        league = v.get("league_xwoba_same_batting_side")  # hitters who bat from his side, this season
+        if league and league != "n/a":
+            put("xwoba", "all", hand, season, league=float(league))
         for span, stats in ((season, v["this_season"]), (three, v["three_seasons"]["stats"])):
             for k, s in stats.items():
                 put(k, "all", hand, span, value=s["value"], percentile=s.get("percentile"))
@@ -188,7 +191,7 @@ def said_number(said):
 
 def scale(stat, kind):
     """What to multiply a sheet value by to get the way it's written in a report."""
-    if kind not in ("value", "average") or stat in RATES or stat in COUNTS or stat in ("ev90", "median_la", "sd_la"):
+    if kind not in ("value", "average", "league") or stat in RATES or stat in COUNTS or stat in ("ev90", "median_la", "sd_la"):
         return 1
     return 100
 
@@ -216,10 +219,10 @@ def look_up(index, label, season):
         if kind not in facts:
             raise Unknown(f"the stat sheet has no {name}" + (": he isn't ranked there" if kind == "percentile" else ""))
         raw = facts[kind] * scale(stat, kind)
-        if kind in ("value", "average") and stat not in COUNTS and stat not in SHARES:
+        if kind in ("value", "average", "league") and stat not in COUNTS and stat not in SHARES:
             printed = float(re.search(r"-?[\d.]+", show(stat, facts[kind]))[0])
         else:
-            printed = round(raw, 0 if stat in COUNTS or kind not in ("value", "average") else 1)
+            printed = round(raw, 0 if stat in COUNTS or kind not in ("value", "average", "league") else 1)
         out.append((raw, printed, name))
     return out
 

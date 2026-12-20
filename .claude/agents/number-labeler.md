@@ -26,7 +26,7 @@ JSON object on each line, and one line for every tag:
 | Field | Use | If left out |
 |---|---|---|
 | `stat` | A name from the worksheet's list | Required |
-| `kind` | `value`, `percentile`, `average` (other hitters on the same stat, for low and away), `rank`, or `group` (how many hitters were ranked) | `value` |
+| `kind` | `value`, `percentile`, `average` (other hitters on the same stat, for low and away), `league` (the league xwOBA for hitters who bat from his side, against one pitcher hand: give `hand`), `rank`, or `group` (how many hitters were ranked) | `value` |
 | `span` | `"2025"`, or the 3-year look as `"2024-26"`. A list when the claim covers each of several seasons | This season |
 | `hand` | `rhp` or `lhp`, the pitcher's hand | Both |
 | `pitch` | `fastball`, `breaking`, `offspeed`, `95_plus` or `under_95` (four-seamers and sinkers by velocity), `home`, `road` | All |

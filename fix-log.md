@@ -45,6 +45,14 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-20 | Rice | Average called a weakness | Lighter impact vs LHP, 70th percentile xISO | That's above average | Cut | Reviewer |
 | 12-20 | Rice | Contradiction | "Power over contact", backed by xBA | Two meanings of contact: the overview uses it for how well he hits the ball | "Power over batting average" | Reviewer |
 | 12-20 | Rice | Guess as fact | "The tradeoff" of his patience was more swing and miss | Says patience caused the whiffs, but his swing rate barely moved (16th to 20th percentile). Reviewer's doubt | "However, 2026 came with" | Final read |
+| 12-20 | Story | Harsh wording | Chase rate "climbed to the bottom of the league" | Reads as a knock, like "one of the worst" | "Climbed to the 1st percentile" | Reviewer |
+| 12-20 | Story | Claim the data doesn't back | "The trajectory stayed low" | Air% was the 41st percentile in 2025 (average) and median launch angle the 37th, so it wasn't low before | "The trajectory was low" | Reviewer |
+| 12-20 | Story | Small sample not flagged | Home and road wOBA in 136 and 130 PA as plain results | The context note says to call 100-199 PA an early read | "In early reads" | Reviewer |
+| 12-20 | Story | Small sample not flagged | Off-speed .250 xwOBA over the 3-year look as a plain result | It's 122 PA, in the 100-199 early-read range | "An early read at 122 PA" | Reviewer |
+| 12-20 | Story | Guess as fact | "That left his xwOBA in the 1st percentile" | States a cause as fact | "And his xwOBA fell to the 1st percentile" | Final read |
+| 12-20 | Story | Overstated wording | Style: "Pull-heavy in 2026 (65th percentile)" | 65th is only modestly above average, and his 3-year pull% is the 21st | "Pulled more in 2026: 46.7% pull% (65th percentile)" | Final read |
+| 12-20 | Story | Missing number in bullet | Three bullets gave a percentile with no value (launch angle spread, fastball xwOBA, swing%) | Every bullet needs a number and its percentile | Added 27.3°, .314 and 55.7% | Final read |
+| 12-20 | Story | Unclear season | "The league xwOBA for right-handed hitters is .327 against them", in a sentence on the 3-year look | The labeler took .327 as a 3-year number; it is 2026 | "In 2026, right-handed hitters as a group had a .327 xwOBA against them" | Number check |
 
 ## Rules that came from fixes
 
