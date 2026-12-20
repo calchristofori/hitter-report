@@ -1,0 +1,89 @@
+# Fix log
+
+Every fix made to a draft after the writer finished, and why. Two reports with the same kind
+of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read this file.
+
+## Fixes
+
+| Date | Hitter | Kind | Draft said | Why it was wrong | Now | By |
+|---|---|---|---|---|---|---|
+| 12-20 | Frelick | Missing playing time | Explained an HR drop without PA | He had 210 fewer PA | Rule 1 | Claude |
+| 12-20 | Frelick | Guess as fact | Two reasons stated as fact | The stat sheet only suggests them | Rule 2 | Claude |
+| 12-20 | Frelick | Fluff | A cliche | Cal's voice is plain | Cut | Claude |
+| 12-20 | Frelick | Harsh wording | Blunt lines on weaknesses | Cal: don't call players out | Softened; rule 3 | Claude |
+| 12-20 | Rutschman | Harsh wording | "There is no single carrying tool here" | Reads as a knock | "The production is balanced between hit and power" | Claude |
+| 12-20 | Rutschman | Harsh wording | "Passive in the zone" as a weakness | Same | "Swing decisions: lets many strikes go by" | Claude |
+| 12-20 | Mead | Average called a weakness | Breaking balls, 54th percentile | That's average | "Less proven vs RHP" | Claude |
+| 12-20 | Mead | Claim the data doesn't back | Pitchers "challenged" him with fastballs | Fastball zone rate was the 40th percentile | "Leaned on fastballs" | Claude |
+| 12-20 | Mead | Contradiction | Contact "less consistent", and contact a strength | Two meanings of contact | "The quality of his contact varies more" | Claude |
+| 12-20 | Isbel | Contradiction | "Selective in the zone" as style, swing decisions a weakness | Taking strikes while chasing isn't selective | "Passes on strikes" | Claude |
+| 12-20 | Isbel | Harsh wording | "The contact simply hasn't come with impact" | A little blunt | "Hasn't come with much impact" | Claude |
+| 12-20 | All | Harsh wording | Chart corner "Poor decisions" | Same rule applies to charts | "Chases, takes strikes" | Claude |
+| 12-20 | Kelly | Claim the data doesn't back | "Rarely gets to two strikes" | It's 46% of his PA: low for the league (10th percentile), not rare | "Less often than most" | Reviewer |
+| 12-20 | Kelly | Claim the data doesn't back | Exit velocities leave "little room for power" without lift and pull | vs LHP his xISO was the 78th percentile with pulled air% in the 26th | "Less room for power" | Reviewer |
+| 12-20 | Kelly | Claim the data doesn't back | "His power depends on" pulled balls in the air | True of his HR. His xISO vs LHP was in the 78th percentile with pulled air% in the 26th. The reviewer raised it as a doubt | "His home runs depend on" | Claude |
+| 12-20 | De La Cruz | Contradiction | Produced with "both contact and power", then "below-average contact" under Plate Discipline | Two meanings of contact: xBA is the 89th percentile, whiff% the 29th | "Both batting average and power" | Reviewer |
+| 12-20 | De La Cruz | Claim the data doesn't back | "Selective" (three places) | In-zone swing minus chase is the 15th percentile: he lets strikes go too. The reviewer raised it as a doubt | "Patient" | Claude |
+| 12-20 | De La Cruz | Claim the data doesn't back | Patience "leaves him with two strikes often" | Two-strike rate was the 72nd percentile in 2025 too, when he swung more. Reviewer's doubt | "He also gets to two strikes often" | Claude |
+| 12-20 | De La Cruz | Claim the data doesn't back | "Doesn't chase them much" on breaking balls | 61st percentile is close to average. Reviewer's doubt | "More than most" | Claude |
+| 12-20 | Frelick | Season not named | "He whiffed on just 9.9%" against 95+ MPH | It follows a 3-year line but is a 2026 number | "In 2026, he whiffed" | Number check |
+| 12-20 | Mead | Season not named | "BB% doubled from 5.7%" | Didn't say which season the 5.7% was | "From 5.7% in 2025" | Number check |
+| 12-20 | Frelick | Missing playing time | 2026 PA drop given without the IL | IL days weren't in the data yet. Cal's note asks for them | 39 days on the IL | Claude |
+| 12-20 | Rutschman | Missing playing time | 2025 and 2026 fell short with no reason given | IL days weren't in the data yet. Cal's note asks for them | 73 and 39 days on the IL | Claude |
+| 12-20 | Mead | Missing playing time | No IL time mentioned | IL days weren't in the data yet. Cal's note asks for them | 60 days in 2026 on the IL | Claude |
+| 12-20 | Isbel | Missing playing time | PA "slipped" to 323 in 2026, no IL time | IL days weren't in the data yet. Cal's note asks for them | 53 days in 2026 on the IL | Claude |
+| 12-20 | Contreras | Claim the data doesn't back | K% "near 25% over the past 3 seasons" | It was 26.8% in 2024 | "Between 25% and 27%" | Number check, approved by Cal |
+
+## Rules that came from fixes
+
+| # | Rule | Where | Tested |
+|---|---|---|---|
+| 1 | Check PA before explaining a change in HR or totals | Writing rules | Not on its own |
+| 2 | Word a reason as a reading, not a fact | Writing rules | Not on its own |
+| 3 | Softer language for weaknesses | Cal's note | Held mostly: Rutschman and Isbel still needed small fixes |
+| 4 | No strength, weakness or style point contradicts another, or the sections above | Writing rules | 12-20: 1 of 2. Isbel came out clean. Mead repeated the same slip. Later: Kelly clean, De La Cruz had one ("contact") |
+| 5 | Launch angle SD is about how much his launch angles vary, not how much contact he makes | Cal's note | 12-20: held once, De La Cruz |
+| 6 | Before using a strong word like "rarely" or "depends on", look up the stat that would prove it wrong | Writing rules | 12-20: didn't hold. De La Cruz's draft still had 3 |
+
+## Tests
+
+**Rule 4, 12-20.** Fresh writers redid Mead and Isbel without seeing the log or the old drafts (`drafts/rule-test/`).
+- Isbel: "passive in the zone" now matches swing decisions as a weakness
+- Mead: still "his contact is less consistent" next to contact as a strength. Both Mead writers said it, so
+  the likely cause is upstream: Cal's note ties launch angle SD to how "consistent" he is
+- Mead's other two fixes didn't come back. Breaking balls are still a weakness, but now on a 3-year number
+  (25th percentile) that the lower PA cutoffs made available
+
+**Reviewer, 12-20.** Two reviewers got the original Mead and Isbel drafts, each with one planted wrong number, and
+a log without those hitters (`drafts/rule-test/review-*`). Giveaway examples were left out of their instructions.
+- 7 known mistakes: 5 fixed, 2 raised as doubts, 0 missed. Both planted numbers were fixed
+- The 2 doubts were Mead's: "challenged" with fastballs, and contact "less consistent"
+- 4 more small fixes, all backed by the stat sheet or the rules. No correct line was made wrong
+- Not tested: the whole workflow from start to finish, or a hitter nobody had checked first
+
+**Full workflow, 12-20.** Carson Kelly was the first new hitter through writer and reviewer.
+- Reviewer: 2 fixes, 5 doubts. Claude's check after it found nothing else, and acted on 1 doubt
+- Rule 5 wasn't tested: the report never mentions launch angle SD
+- Rule 4: no contradictions in the draft
+
+**Full workflow, 12-20.** Elly De La Cruz, the first written with rule 6.
+- Reviewer: 1 fix, 3 doubts. Claude agreed with all 3 and changed them
+- Rule 6 didn't stop the writer: "selective", "leaves him with two strikes", "doesn't chase them much"
+- Rule 5 held: launch angle spread is described as tight or wide, never as contact
+
+**Number check, 12-20.** Six finished reports, with copies of Isbel and Kelly carrying planted mistakes (`drafts/check-test/`).
+- Planted: 17 wrong numbers, such as another stat's percentile, the wrong season or the hands swapped. 17 caught,
+  by labelers who weren't told to expect any
+- False alarms: 0. Eight numbers couldn't be checked at first: three were gaps in the check (now handled) and five
+  were unclear sentences (now reworded)
+- Swapping a wrong number in for each right one (Rutschman, De La Cruz): 423 of 428 caught. The 5 misses were loose
+  but true, such as "59th or better" for a hitter who was 89th or better
+- Now: 632 of 632 numbers match across the six, with the IL days added
+- Home/road, velocity results and IL days reached the stat sheets later on 12-20
+
+**Number check on Contreras, 12-20.** Cal's own report, and the first with home/road and velocity results.
+- 81 of 82 match the stat sheet, once the nightly build added home/road and velocity. Claude had already recomputed
+  those 22 from raw pitches, with the same result
+- Fixed, now 83 of 83: K% "near 25% over the past 3 seasons" was 26.8% in 2024, then 25.2% twice
+- Two false alarms from a bug: "above" and "mid-" were ignored when one number covered several stats. Fixed, and the
+  other six reports still pass

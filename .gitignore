@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+# Data never goes in git
+*.csv
+*.parquet
+*.dump
+# Finished reports stay local until sharing is settled
+reports/*
+!reports/.gitkeep
+# Old drafts and tests hold stats too
+drafts/
+# Machine files
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/settings.local.json
+
+# League-wide counts saved between runs
+cache/
