@@ -143,6 +143,17 @@ def plain(name):
     return unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().strip()
 
 
+def current_team(conn, pid, season, teams):
+    """The club he last batted for that season. The season table lists every club he played for."""
+    if " / " not in (teams or ""):
+        return teams
+    row = conn.execute("""
+        SELECT p.batting_team FROM pbp p JOIN mlb_games g ON g.game_pk = p.game_pk
+        WHERE p."matchup.batter.id" = %s AND g.season = %s AND g.game_type = 'R'
+        ORDER BY p.game_date DESC, p."atBatIndex" DESC LIMIT 1""", (pid, season)).fetchone()
+    return row["batting_team"] if row else teams
+
+
 def find_hitter(conn, name, season, pid=None):
     rows = conn.execute(
         "SELECT batter_id, name, teams, pos, age, bats, throws, pa, sprint_speed "
@@ -702,7 +713,7 @@ def build(conn, who, season):
                         (season,)).fetchone()["d"]
     service = service_time(conn, pid, season)
     return {
-        "player": {"id": pid, "name": who["name"], "team": who["teams"], "position": who["pos"],
+        "player": {"id": pid, "name": who["name"], "team": current_team(conn, pid, season, who["teams"]), "teams": who["teams"], "position": who["pos"],
                    "age": who["age"], "bats": who["bats"], "throws": who["throws"],
                    "sprint_speed": None if who["sprint_speed"] is None else float(who["sprint_speed"])},
         "season": season, "regular_season_through": str(last),
@@ -984,7 +995,7 @@ def readable(d):
                 f"{cell(v['this_season'].get(k))} | {v['three_seasons']['stats'][k]['display']}"
                 for v in hands.values()) + " |")
         out += ["", f"Regulars who bat {p['bats']} take {d['regulars_share_vs_lhp']['display']} of their PA against "
-                "lefties. League xwOBA for that batting side: " + ", ".join(
+                f"lefties. League xwOBA for that batting side in {d['season']}: " + ", ".join(
                     f"{v['league_xwoba_same_batting_side']} {names[h]}" for h, v in hands.items()) + ".", ""]
     out += [f"## Velocity and pitch type by hand, {d['season']} only", "",
             "Shown only with enough sample; n/a means too small.", "",
