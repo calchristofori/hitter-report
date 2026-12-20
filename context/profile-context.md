@@ -28,7 +28,7 @@ Expected stats are the better barometer of performance because they get at funda
 - 200+ PA: read normally.
 - 100-199 PA: call it an early read and give the PA.
 - Under 100 PA: no conclusions from that season alone.
-- These apply to splits too, so vs LHP and 95+ MPH will often be early reads.
+- These apply to splits too, so vs LHP and 95+ MPH will often be early reads. So do results by pitch type, even though they are ranked from 50 PA.
 
 ## Profile Structure & Context
 
@@ -126,7 +126,8 @@ Expected stats are the better barometer of performance because they get at funda
 - Context
 	- This is the synthesis of how the hitter drives value. How do his swing decisions, contact, and batted ball profile combine to yield his xwOBA?
 	- Choose what matters most to his production, not just his highest and lowest percentiles. Everything here should already be supported in the sections above.
-	- Style is how he gets there, and is neither good nor bad. Examples are power over contact, pull-heavy, or aggressive early in counts.
+	- A stat from about the 40th to 60th percentile is average: not a strength or a weakness. An above-average stat is never a weakness.
+	- Style is how he gets there, and is neither good nor bad. Examples are power over batting average, pull-heavy, or aggressive early in counts.
 
 #### What to Watch
 

@@ -37,6 +37,14 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-20 | Clement | Small sample not flagged | .383 wOBA vs LHP "in 187 PA" in 2025 | The context note says to call 100-199 PA an early read. Reviewer's doubt | "An early read at 187 PA" | Final read |
 | 12-20 | Clement | Guess as fact | The pull side "is his clearest path to damage" | All 30 HR were pulled, but the path is a reading. Reviewer's doubt | "Looks like" | Final read |
 | 12-20 | Clement | Unclear number | wOBA ahead of xwOBA "by 14 to 22 points" | True, but the check can't look up a range of gaps | "14 points in 2024, 18 in 2025 and 22 in 2026" | Number check |
+| 12-20 | Rice | Claim the data doesn't back | The gap by handedness "is mostly about damage" | True of 2026 only. Across three seasons his xBA is 42 points apart too (.285 vs .243) | "In 2026 was mostly about damage" | Reviewer |
+| 12-20 | Rice | Season not named | Five changes (BB%, whiff% overall and vs fastballs, xwOBA vs 95+, breaking balls in the zone) with no starting season | Didn't say the first number was 2025 | Added "in 2025" | Reviewer |
+| 12-20 | Rice | Small sample not flagged | Off-speed in 105 PA and under 95 MPH in 156 PA, as plain results | The context note says to call 100-199 PA an early read | "An early read at" 105 and 156 PA | Reviewer |
+| 12-20 | Rice | Claim the data doesn't back | Pitchers are "not counting on a chase" with breaking balls | Breaking balls low and away, off the plate, rose too: 49th percentile to 82nd | "Challenging him with spin more often" | Reviewer |
+| 12-20 | Rice | Average called a weakness | Swing and miss, led by a 41st percentile whiff rate | That's average. The K% (31st) is the weakness | Leads with strikeouts; whiff rate is support | Reviewer |
+| 12-20 | Rice | Average called a weakness | Lighter impact vs LHP, 70th percentile xISO | That's above average | Cut | Reviewer |
+| 12-20 | Rice | Contradiction | "Power over contact", backed by xBA | Two meanings of contact: the overview uses it for how well he hits the ball | "Power over batting average" | Reviewer |
+| 12-20 | Rice | Guess as fact | "The tradeoff" of his patience was more swing and miss | Says patience caused the whiffs, but his swing rate barely moved (16th to 20th percentile). Reviewer's doubt | "However, 2026 came with" | Final read |
 
 ## Rules that came from fixes
 
@@ -48,6 +56,10 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 4 | No strength, weakness or style point contradicts another, or the sections above | Writing rules | 12-20: 1 of 2. Isbel came out clean. Mead repeated the same slip. Later: Kelly clean, De La Cruz had one ("contact") |
 | 5 | Launch angle SD is about how much his launch angles vary, not how much contact he makes | Context note | 12-20: held once, De La Cruz |
 | 6 | Before using a strong word like "rarely" or "depends on", look up the stat that would prove it wrong | Writing rules | 12-20: didn't hold. De La Cruz's draft still had 3 |
+| 7 | A stat from about the 40th to 60th percentile isn't a strength or weakness, and an above-average one is never a weakness | Context note | 12-20: held three times, Rice, Clement and Mead |
+| 8 | When a number changes, name the season it started from | Writing rules | 12-20: held twice, Rice and Clement |
+| 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part. Both drafts missed under 95 MPH |
+| 10 | Use "contact" only for how often he hits the ball; "batting average" for xBA, "impact" for exit velocity | Writing rules | 12-20: held once, Mead |
 
 ## Tests
 
@@ -91,3 +103,17 @@ a log without those hitters (`drafts/rule-test/review-*`). Giveaway examples wer
 - Fixed, now 83 of 83: K% "near 25% over the past 3 seasons" was 26.8% in 2024, then 25.2% twice
 - Two false alarms from a bug: "above" and "mid-" were ignored when one number covered several stats. Fixed, and the
   other six reports still pass
+
+**Rules 7-9, 12-20.** Fresh writers redid Rice and Clement without seeing the log or the old drafts (`drafts/rule-test/`).
+- Rule 7 held: Rice's 68th percentile xwOBA vs LHP is "above average rather than elite", not a weakness. All six weaknesses across both drafts are at the 31st percentile or lower
+- Rule 8 held: every change in both drafts names the season it started from
+- Rule 9 held for pitch types: Rice's off-speed (105 PA) and Clement's breaking balls (195 PA) are early reads, and Clement's 87 PA off-speed was replaced by the 3-year look. Both 95+ MPH lines are early reads
+- Rule 9 missed under 95 MPH in both: Rice's .522 xwOBA "in 156 PA" and Clement's ".306 mark under 95 (6th, 149 PA)" give the PA but not the label. The context note names only 95+ MPH
+
+**Rules 7 and 10 on Mead, 12-20.** A fresh writer redid Mead, who had made both mistakes before (`drafts/rule-test-2/`).
+- "Contact" appears once outside the heading: a strength backed by whiff rate, the meaning rule 10 allows. The two
+  earlier Mead drafts used it five and six times, including "his contact is less consistent"
+- Weaknesses are 24th, 25th and 23rd percentile. Earlier drafts listed breaking balls at the 54th. That 54th is now
+  described neutrally, as an early read on 101 PA
+- One run, on a hitter the rules were written from. The note still gives "power over contact" as a style example,
+  which is how Rice's draft slipped

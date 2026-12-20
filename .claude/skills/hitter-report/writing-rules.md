@@ -40,7 +40,8 @@ Use `- ` for bullets, one line each. Aim for 700-1,000 words, not counting headi
 - Every number comes from his `stat-sheet.md`, or from subtracting two numbers on it.
 - If the sheet says something is "Not available", leave it out of the report, and tell the
   user what was missing.
-- Say which season or span a number belongs to when it isn't this season's.
+- Say which season or span a number belongs to when it isn't this season's. When a number changes,
+  name the season it started from: "from 9.4% in 2025 to 12.7%", not "from 9.4% to 12.7%".
 - If he has no percentile, give the number and his PA (or swings, if that's what the sheet
   has), and don't rank him.
 - HR and other totals depend on playing time. When they change between seasons, check PA
@@ -52,6 +53,8 @@ Use `- ` for bullets, one line each. Aim for 700-1,000 words, not counting headi
   swing rate or pitches in the zone by the percentile, not the raw rate.
 - Before using a strong word like "rarely" or "depends on", look up the stat that would prove
   it wrong.
+- Use "contact" only for how often he hits the ball. For xBA, say "batting average"; for exit
+  velocity, say "impact".
 - Before finishing, check that no strength, weakness, or style point contradicts another, or
   anything in the sections above.
 - Word a reason as a reading of the numbers ("suggests"), not a fact. Don't bring in
