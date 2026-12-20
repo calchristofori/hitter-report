@@ -16,12 +16,7 @@ one. If it warns that its self-check failed, stop and say so. Otherwise it print
 the path of the stat sheet, in the hitter's own folder under `reports/`.
 
 ## 2. Write the report
-Copy in the latest guide and example. Both are edited in Obsidian, so the copies in
-`context/` are never edited here:
-```bash
-cp ~/Documents/"Obsidian Vault/4 - AI Entrepreneurship/MLB HItter Profile/Hitter Profile Context.md" context/profile-context.md && cp ~/Documents/"Obsidian Vault/4 - AI Entrepreneurship/MLB HItter Profile/Hitter Profile Example.md" context/profile-example.md
-```
-If that fails, stop and say so. Then start the `report-writer` agent with the hitter's folder
+Start the `report-writer` agent with the hitter's folder
 and nothing else: no hints about what to say. It has to be a separate agent, because you do
 the final read in step 4 and shouldn't be judging your own draft.
 

@@ -47,3 +47,8 @@ Baseball-Reference before publishing it.
 
 Turns that folder's `report.md` and stat sheet into `report.html`, one file that
 opens in any browser. The design is in `template/report.html`.
+
+## License
+
+The code is under the MIT License (`LICENSE`). The Inter fonts in `template/fonts/` are
+© The Inter Project Authors, under the SIL Open Font License 1.1 (https://openfontlicense.org).
