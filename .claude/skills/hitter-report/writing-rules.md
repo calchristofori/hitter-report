@@ -2,7 +2,7 @@
 
 Readers are informed: they know the stats and the league. `profile-context.md` says how to
 judge a hitter and what each section is for. `profile-example.md` is the finished product:
-Cal's own report on Willson Contreras. This file covers only the format and the facts.
+a hand-written report on Willson Contreras. This file covers only the format and the facts.
 
 ## Match the example
 - Match its voice, how much it says, and how it moves from a point to the numbers behind it.

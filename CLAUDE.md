@@ -19,7 +19,7 @@ no API key.
 ## Where things go
 - `.claude/skills/hitter-report/`: the workflow's steps and writing rules
 - `.claude/agents/`: the writer, the reviewer and the number labeler
-- `.claude/skills/log-my-edits/`: logs Cal's own changes to a report
+- `.claude/skills/log-my-edits/`: logs manual changes to a report
 - `context/`: how to evaluate hitters
 - `scripts/`: code for steps 1, 5 and 6
 - `template/`: the HTML page
@@ -28,8 +28,8 @@ no API key.
 
 ## Learning from fixes
 1. Log each fix to a draft in `fix-log.md`, with its kind
-2. When the same kind shows up in two reports, draft a one-line rule and ask Cal
-3. Voice and baseball rules go in Cal's note; fact and format rules in `writing-rules.md`
+2. When the same kind shows up in two reports, draft a one-line rule and ask for approval
+3. Voice and baseball rules go in the context note; fact and format rules in `writing-rules.md`
 4. Test a new rule by rerunning a past hitter with a fresh writer, then log the result
 
 ## Rules

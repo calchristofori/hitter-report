@@ -44,7 +44,7 @@ Share of PA against LHP: league 30.0%. All LHH 24.9%, all RHH 34.2%,
 switch-hitters 31.0%. Qualified (502+ PA) LHH 30.0%, RHH 28.4%.
 - Compare a hitter with regulars who bat from the same side. The playing time chart marks it
 
-## Percentiles (Cal's standard, adopted 2026-12-19)
+## Percentiles (standard adopted 2026-12-19)
 The same rule is in `~/mlb-desk/context/data_guide.md`. Change both together.
 - **Compare with** hitters in the same season and split who had **300+ PA
   overall, 200+ vs RHP or 100+ vs LHP** (267, 279 and 248 in 2026). The groups

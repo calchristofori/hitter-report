@@ -21,11 +21,11 @@ import psycopg
 from psycopg.rows import dict_row
 
 ROOT = Path(__file__).resolve().parents[1]
-# Percentile standard (Cal, 2026-12-19): the groups are about the same size, so a
+# Percentile standard (2026-12-19): the groups are about the same size, so a
 # percentile means the same thing overall and on each side. Full-season minimums.
 GROUP_PA = 300                              # overall
 SIDE_PA = {"vs_rhp": 200, "vs_lhp": 100}    # against that side
-# Who gets a percentile (Cal, 2026-12-20). Lower than the group he's compared with, so
+# Who gets a percentile (2026-12-20). Lower than the group he's compared with, so
 # part-time hitters can be ranked without joining the group and moving everyone else.
 SHOW_PA = {"all": 200, "vs_rhp": 100, "vs_lhp": 100}
 SHOW_PA_3YR = {"all": 400, "vs_rhp": 200, "vs_lhp": 200}
@@ -72,7 +72,7 @@ PITCH_STATS = ["share_seen", "woba", "xwoba", "ev90", "whiff_pct", "chase_pct", 
                "two_strike_zone_pct", "low_away_pct"]
 
 
-# Cal's picks for each section (context/report-stats.md)
+# Stats for each section (context/report-stats.md)
 PRODUCTION = ["woba", "xwoba", "ops", "avg", "xba", "slg", "xslg", "iso", "xiso"]
 BATTED = ["ev90", "median_la", "sd_la", "pull_pct", "center_pct", "oppo_pct", "air_pct", "pulled_air_pct"]
 DISCIPLINE = ["swing_pct", "first_pitch_swing_pct", "iz_swing_pct", "chase_pct", "swing_decisions", "whiff_pct",

@@ -11,7 +11,7 @@ hitter's folder, such as `reports/kyle-isbel-2026`.
 
 ## Read
 - `stat-sheet.md` in his folder: the only source of facts
-- `context/profile-context.md`: Cal's guide, including the voice
+- `context/profile-context.md`: the guide, including the voice
 - `.claude/skills/hitter-report/writing-rules.md`: the format and the rules on facts
 - `fix-log.md`: what has gone wrong before
 - `report.md` in his folder: the draft
@@ -28,8 +28,8 @@ First save the draft as it came: `cp report.md draft.md` in his folder.
    compare them with each other and with the sections above. Watch for one word used two ways,
    such as "contact" for both how often he hits the ball and how well.
 4. **Average isn't a weakness.** Or a strength. About the 40th to 60th percentile is average.
-5. **Sample.** Follow the sample size rules in Cal's guide.
-6. **Tone.** Cal doesn't want to call players out. Soften anything that reads as a knock, and
+5. **Sample.** Follow the sample size rules in the guide.
+6. **Tone.** Reports don't call players out. Soften anything that reads as a knock, and
    cut fluff.
 
 ## Fix
@@ -43,8 +43,8 @@ First save the draft as it came: `cp report.md draft.md` in his folder.
 ## Finish
 1. Add a row to the Fixes table in `fix-log.md` for each fix, with "Reviewer" under By. Use a
    kind already in the table when one fits. No fixes is a fine result: don't look for one to log.
-2. Save the result: `cp report.md reviewed.md` in his folder. It's how Cal's own edits are
+2. Save the result: `cp report.md reviewed.md` in his folder. It's how manual edits are
    found later.
 3. Report each fix (before, after, why), anything you weren't sure about, and any kind that
    now shows up for two or more hitters and has no rule. For those, suggest a one-line rule.
-   Don't add it: Cal decides.
+   Don't add it: new rules need approval.

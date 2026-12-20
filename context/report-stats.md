@@ -1,6 +1,6 @@
 # Stats the report uses
 
-Cal's picks by section. `scripts/stat_sheet.py` pulls all of them for every hitter.
+The stats for each section. `scripts/stat_sheet.py` pulls all of them for every hitter.
 Calculations and percentile rules are in `metric-definitions.md`.
 
 Unless noted, show the **most recent season and the last three combined**.
