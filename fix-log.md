@@ -33,6 +33,10 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-20 | Mead | Missing playing time | No IL time mentioned | IL days weren't in the data yet. The context note asks for them | 60 days in 2026 on the IL | Claude |
 | 12-20 | Isbel | Missing playing time | PA "slipped" to 323 in 2026, no IL time | IL days weren't in the data yet. The context note asks for them | 53 days in 2026 on the IL | Claude |
 | 12-20 | Contreras | Claim the data doesn't back | K% "near 25% over the past 3 seasons" | It was 26.8% in 2024 | "Between 25% and 27%" | Number check |
+| 12-20 | Clement | Claim the data doesn't back | "The overall drop in results came against lefties" | True of wOBA, but his xwOBA fell against both sides (.280 to .256 vs RHP). Reviewer's doubt | Added "though his xwOBA fell against both sides" | Final read |
+| 12-20 | Clement | Small sample not flagged | .383 wOBA vs LHP "in 187 PA" in 2025 | The context note says to call 100-199 PA an early read. Reviewer's doubt | "An early read at 187 PA" | Final read |
+| 12-20 | Clement | Guess as fact | The pull side "is his clearest path to damage" | All 30 HR were pulled, but the path is a reading. Reviewer's doubt | "Looks like" | Final read |
+| 12-20 | Clement | Unclear number | wOBA ahead of xwOBA "by 14 to 22 points" | True, but the check can't look up a range of gaps | "14 points in 2024, 18 in 2025 and 22 in 2026" | Number check |
 
 ## Rules that came from fixes
 
