@@ -170,31 +170,29 @@ def playing_time_chart(sheet):
 def production_chart(sheet):
     splits = [(n, sheet["production_by_hand"][k]) for k, n in
               (("all", "Overall"), ("vs_rhp", "vs. RHP"), ("vs_lhp", "vs. LHP")) if sheet["production_by_hand"][k]]
-    plotted = lambda r: r["pa"] >= 50 and None not in (r["woba"]["value"], r["xwoba"]["value"])
-    # Tiny samples can land anywhere, so they get numbers but no dots, and don't stretch the scale
-    vals = [v for _, rows in splits for r in rows if plotted(r)
-            for v in (r["woba"]["value"], r["xwoba"]["value"], r["league_woba"])] or [.28, .36]
-    pad = max(.006, (.08 - (max(vals) - min(vals))) / 2)  # keeps small gaps from looking big
-    lo, hi = min(vals) - pad, max(vals) + pad
+    # Dots sit at his percentiles, so the scale is the same for every hitter. Unranked rows get numbers but no dots
+    plotted = lambda r: r["woba"]["percentile"] and r["xwoba"]["percentile"]
     W, L, R = 680, 80, 352
     cols = [(432, "wOBA"), (512, "xwOBA"), (586, "OPS"), (676, "PA")]
-    X = lambda v: L + (v - lo) / (hi - lo) * (R - L)
+    X = lambda p: L + p / 100 * (R - L)
     out = (f'<circle cx="7" cy="15" r="7" fill="{GOLD}"/>' + text(21, 20, "wOBA", color=NAVY)
            + f'<circle cx="112" cy="15" r="6" fill="{CREAM}" stroke="{NAVY}" stroke-width="2"/>' + text(125, 20, "xwOBA", color=NAVY)
-           + f'<line x1="222" x2="222" y1="6" y2="24" stroke="{SUB}" stroke-width="2"/>' + text(231, 20, "League wOBA", color=NAVY))
+           + f'<line x1="222" x2="222" y1="6" y2="24" stroke="{SUB}" stroke-width="2"/>' + text(231, 20, "League median", color=NAVY))
     y, faded, said = 32, False, []
     for i, (name, rows) in enumerate(splits):
         y += 32 if i == 0 else 62
         out += (header_row(y, name, cols, W) if i == 0 else text(0, y, name, color=NAVY, size=15, weight=600)
                 + f'<line x1="0" x2="{W}" y1="{y+10}" y2="{y+10}" stroke="{LINE}"/>')
+        if i == 0:
+            out += "".join(text(X(p), y, str(p), a, size=12) for p, a in ((0, "start"), (50, "middle"), (100, "end")))
         y += 8
         for j, r in enumerate(rows):
             y += 32 if j == 0 else 50
             m, b = y - 5, 600 if j == 0 else 400
-            w, xw = r["woba"]["value"], r["xwoba"]["value"]
+            w, xw = r["woba"]["percentile"], r["xwoba"]["percentile"]
             row = text(0, y, r["span"], color=NAVY, size=14, weight=b)
             if plotted(r):
-                g = X(r["league_woba"])
+                g = X(50)
                 row += (f'<line x1="{L}" x2="{R}" y1="{m}" y2="{m}" stroke="{LINE}"/>'
                         f'<line x1="{X(w):.1f}" x2="{X(xw):.1f}" y1="{m}" y2="{m}" stroke="{NAVY}" stroke-width="3"/>'
                         f'<line x1="{g:.1f}" x2="{g:.1f}" y1="{m-10}" y2="{m+10}" stroke="{SUB}" stroke-width="2"/>'
@@ -209,7 +207,7 @@ def production_chart(sheet):
             faded |= not r["enough_pa"]
             said.append(f"{name} {r['span']}: " + ", ".join(
                 f"{'n/a' if r[k]['value'] is None else rate(r[k]['value'])} {n}" for k, n in (("woba", "wOBA"), ("xwoba", "xwOBA"), ("ops", "OPS"))))
-    return figure("Production by pitcher hand", "Percentiles are under each number; 99 is best."
+    return figure("Production by pitcher hand", "Dots show MLB percentile; 99 is best."
                   + (" Faded rows have too few PA to rank." if faded else ""),
                   f'<svg viewBox="0 0 {W} {y+26}" role="img" aria-label="{"; ".join(said)}">{out}</svg>')
 
