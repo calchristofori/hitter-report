@@ -42,6 +42,7 @@ Use `- ` for bullets, one line each. Aim for 700-1,000 words, not counting headi
   user what was missing.
 - Say which season or span a number belongs to when it isn't this season's. When a number changes,
   name the season it started from: "from 9.4% in 2025 to 12.7%", not "from 9.4% to 12.7%".
+- In a sentence about the 3-year look, name the season for any number that is from this season only.
 - If he has no percentile, give the number and his PA (or swings, if that's what the sheet
   has), and don't rank him.
 - HR and other totals depend on playing time. When they change between seasons, check PA
