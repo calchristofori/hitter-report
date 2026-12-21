@@ -47,3 +47,13 @@ Baseball-Reference before publishing it.
 
 Turns that folder's `report.md` and stat sheet into `report.html`, one file that
 opens in any browser. The design is in `template/report.html`.
+
+## Publishing
+
+```bash
+.venv/bin/python scripts/publish.py reports/trevor-story-2026
+```
+
+Rebuilds the page and copies it to `docs/`, then updates `docs/index.html`. It refuses a
+report whose text hasn't passed the number check. Commit and push `docs/` to put it online
+at https://calchristofori.github.io/hitter-report/. Stat sheets and drafts stay in `reports/`.

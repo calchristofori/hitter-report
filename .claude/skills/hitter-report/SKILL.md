@@ -73,6 +73,9 @@ Give the user the path. The draft banner comes off only when this exact text pas
 If it's on, say why. If `report.md` is edited later, "log my edits"
 picks up the changes.
 
+Don't publish it. Only when the user asks, run
+`.venv/bin/python scripts/publish.py reports/<hitter's folder>`, then commit and push `docs/`.
+
 ## Final summary
 Keep it short:
 - The read on him, in two or three sentences
