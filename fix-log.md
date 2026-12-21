@@ -68,6 +68,7 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 8 | When a number changes, name the season it started from | Writing rules | 12-20: held twice, Rice and Clement |
 | 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part. Both drafts missed under 95 MPH |
 | 10 | Use "contact" only for how often he hits the ball; "batting average" for xBA, "impact" for exit velocity | Writing rules | 12-20: held once, Mead |
+| 11 | The early-read tiers apply to every split, including home/road, and to 3-year numbers by their own PA | Context note | Not yet. From Clement, Rice and Story |
 
 ## Tests
 

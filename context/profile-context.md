@@ -29,6 +29,7 @@ Expected stats are the better barometer of performance because they get at funda
 - 100-199 PA: call it an early read and give the PA.
 - Under 100 PA: no conclusions from that season alone.
 - These apply to splits too, so vs LHP and 95+ MPH will often be early reads. So do results by pitch type, even though they are ranked from 50 PA.
+- The tiers apply to every split, including home/road, and to 3-year numbers by their own PA.
 
 ## Profile Structure & Context
 
