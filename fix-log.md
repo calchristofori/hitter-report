@@ -7,10 +7,6 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 
 | Date | Hitter | Kind | Draft said | Why it was wrong | Now | By |
 |---|---|---|---|---|---|---|
-| 12-20 | Frelick | Missing playing time | Explained an HR drop without PA | He had 210 fewer PA | Rule 1 | Claude |
-| 12-20 | Frelick | Guess as fact | Two reasons stated as fact | The stat sheet only suggests them | Rule 2 | Claude |
-| 12-20 | Frelick | Fluff | A cliche | The voice is plain | Cut | Claude |
-| 12-20 | Frelick | Harsh wording | Blunt lines on weaknesses | Reports don't call players out | Softened; rule 3 | Claude |
 | 12-20 | Rutschman | Harsh wording | "There is no single carrying tool here" | Reads as a knock | "The production is balanced between hit and power" | Claude |
 | 12-20 | Rutschman | Harsh wording | "Passive in the zone" as a weakness | Same | "Swing decisions: lets many strikes go by" | Claude |
 | 12-20 | Mead | Average called a weakness | Breaking balls, 54th percentile | That's average | "Less proven vs RHP" | Claude |
@@ -26,9 +22,7 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-20 | De La Cruz | Claim the data doesn't back | "Selective" (three places) | In-zone swing minus chase is the 15th percentile: he lets strikes go too. The reviewer raised it as a doubt | "Patient" | Claude |
 | 12-20 | De La Cruz | Claim the data doesn't back | Patience "leaves him with two strikes often" | Two-strike rate was the 72nd percentile in 2025 too, when he swung more. Reviewer's doubt | "He also gets to two strikes often" | Claude |
 | 12-20 | De La Cruz | Claim the data doesn't back | "Doesn't chase them much" on breaking balls | 61st percentile is close to average. Reviewer's doubt | "More than most" | Claude |
-| 12-20 | Frelick | Season not named | "He whiffed on just 9.9%" against 95+ MPH | It follows a 3-year line but is a 2026 number | "In 2026, he whiffed" | Number check |
 | 12-20 | Mead | Season not named | "BB% doubled from 5.7%" | Didn't say which season the 5.7% was | "From 5.7% in 2025" | Number check |
-| 12-20 | Frelick | Missing playing time | 2026 PA drop given without the IL | IL days weren't in the data yet. The context note asks for them | 39 days on the IL | Claude |
 | 12-20 | Rutschman | Missing playing time | 2025 and 2026 fell short with no reason given | IL days weren't in the data yet. The context note asks for them | 73 and 39 days on the IL | Claude |
 | 12-20 | Mead | Missing playing time | No IL time mentioned | IL days weren't in the data yet. The context note asks for them | 60 days in 2026 on the IL | Claude |
 | 12-20 | Isbel | Missing playing time | PA "slipped" to 323 in 2026, no IL time | IL days weren't in the data yet. The context note asks for them | 53 days in 2026 on the IL | Claude |
@@ -81,7 +75,7 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part. Both drafts missed under 95 MPH |
 | 10 | Use "contact" only for how often he hits the ball; "batting average" for xBA, "impact" for exit velocity | Writing rules | 12-20: held once, Mead |
 | 11 | The early-read tiers apply to every split, including home/road, and to 3-year numbers by their own PA | Context note | Not yet. From Clement, Rice and Story |
-| 12 | In a sentence about the 3-year look, name the season for any number from this season only | Writing rules | Not yet. From Frelick and Story |
+| 12 | In a sentence about the 3-year look, name the season for any number from this season only | Writing rules | Not yet. From Story |
 
 ## Tests
 
