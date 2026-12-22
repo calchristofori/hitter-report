@@ -16,7 +16,7 @@ Needs a local Postgres `mlb` database with a read-only `mlb_analyst` login.
 ## The stat sheet
 
 ```bash
-.venv/bin/python scripts/stat_sheet.py "Sal Frelick"
+.venv/bin/python scripts/stat_sheet.py "Trevor Story"
 ```
 
 Saves every number the report may use to `reports/<name>-<season>/`.
@@ -24,8 +24,8 @@ Saves every number the report may use to `reports/<name>-<season>/`.
 ## The number check
 
 ```bash
-.venv/bin/python scripts/check_numbers.py reports/sal-frelick-2026 --list
-.venv/bin/python scripts/check_numbers.py reports/sal-frelick-2026
+.venv/bin/python scripts/check_numbers.py reports/trevor-story-2026 --list
+.venv/bin/python scripts/check_numbers.py reports/trevor-story-2026
 ```
 
 The first line lists every number in the report for the `number-labeler` agent, which says
@@ -42,7 +42,7 @@ Baseball-Reference before publishing it.
 ## The page
 
 ```bash
-.venv/bin/python scripts/build_page.py reports/sal-frelick-2026
+.venv/bin/python scripts/build_page.py reports/trevor-story-2026
 ```
 
 Turns that folder's `report.md` and stat sheet into `report.html`, one file that

@@ -1,7 +1,7 @@
 """Step 5: check every number in a hitter's report.md against his stat sheet.
 
-    .venv/bin/python scripts/check_numbers.py reports/sal-frelick-2026 --list   # worksheet for the labeler
-    .venv/bin/python scripts/check_numbers.py reports/sal-frelick-2026          # the check
+    .venv/bin/python scripts/check_numbers.py reports/trevor-story-2026 --list   # worksheet for the labeler
+    .venv/bin/python scripts/check_numbers.py reports/trevor-story-2026          # the check
 
 The number-labeler agent reads the worksheet, never the stat sheet, and says what each
 number claims to be. This script looks that claim up. Keeping the two apart is the point:

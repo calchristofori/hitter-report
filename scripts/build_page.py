@@ -1,6 +1,6 @@
 """Step 6: turn a hitter's report.md and stat sheet into one shareable HTML file.
 
-Usage: .venv/bin/python scripts/build_page.py reports/sal-frelick-2026
+Usage: .venv/bin/python scripts/build_page.py reports/trevor-story-2026
 
 The words come from report.md; the header and every chart come from the stat sheet.
 Fonts and images go inside the file so it can be sent or hosted on its own.

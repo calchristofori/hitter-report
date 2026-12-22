@@ -1,6 +1,6 @@
 ---
 name: hitter-report
-description: Write the hitter profile report for one MLB hitter. Use when asked for a hitter report by name, such as /hitter-report Sal Frelick.
+description: Write the hitter profile report for one MLB hitter. Use when asked for a hitter report by name, such as /hitter-report Trevor Story.
 ---
 
 # Hitter report

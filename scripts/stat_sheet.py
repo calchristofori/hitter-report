@@ -1,6 +1,6 @@
 """Step 1 of the workflow: a hitter's name in, every number the report may use out.
 
-    .venv/bin/python scripts/stat_sheet.py "Sal Frelick" [--season 2026] [--id 686217]
+    .venv/bin/python scripts/stat_sheet.py "Trevor Story" [--season 2026] [--id 596115]
 
 Writes reports/<name>-<season>/stat-sheet.json (for the next steps) and
 stat-sheet.md (for people). The definitions follow context/metric-definitions.md.
