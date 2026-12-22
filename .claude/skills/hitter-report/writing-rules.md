@@ -19,20 +19,20 @@ The page won't build without these headings, in this order:
 | `# <Name>: <season> Hitter Profile` | Exactly this form |
 | The example's opening line in italics | With his last name in place of Contreras |
 | `## Overview` | Write it last |
-| `## Performance` | Holds the next five, each on its own line |
+| `## Performance` | Holds the next three, each on its own line |
 | `**Bulk/Role:**` | |
 | `**Offensive Quality:**` | |
 | `**Contact & Power:**` | |
-| `**Batted Ball Profile**` | |
-| `**Plate Discipline**` | |
+| `## Batted Ball Profile` | |
+| `## Plate Discipline` | |
 | `## Production by Pitch Type` | Results first, then how he's pitched |
 | `## Strengths, Weaknesses, Style` | **Strengths**, **Weaknesses** and **Style**, each with bullets |
 | `## What to Watch in <next season>` | |
 | `## Data & Methods` | Copy the example's bullets word for word |
 
 Put `[chart]` on a line of its own where the example has an image: at the end of each of
-the five Performance parts, after the results in Production by Pitch Type, and at the end
-of that section. That makes seven. Don't add tables.
+the three Performance parts, at the end of Batted Ball Profile and of Plate Discipline, after
+the results in Production by Pitch Type, and at the end of that section. That makes seven. Don't add tables.
 
 Use `- ` for bullets, one line each. Aim for 700-1,000 words, not counting headings or Data & Methods.
 

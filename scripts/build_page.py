@@ -21,12 +21,12 @@ ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "template"
 NAVY, GOLD, SUB, LINE, MUTED, CREAM = (
     "#0E1A2B", "#C9A23A", "#565E6B", "#D8D1C1", "#C2BBAA", "#F3EEE3")
-PARTS = ["Bulk/Role", "Offensive Quality", "Contact & Power", "Batted Ball Profile", "Plate Discipline"]
+PARTS = ["Bulk/Role", "Offensive Quality", "Contact & Power"]
 GROUPS = {"fastball": "Fastball", "breaking": "Breaking", "offspeed": "Offspeed"}
 
 
 def sections(season):
-    return ["Overview", "Performance", "Production by Pitch Type", "Strengths, Weaknesses, Style",
+    return ["Overview", "Performance", "Batted Ball Profile", "Plate Discipline", "Production by Pitch Type", "Strengths, Weaknesses, Style",
             f"What to Watch in {season + 1}", "Data & Methods"]
 
 
@@ -481,8 +481,9 @@ def main():
         sys.exit("This stat sheet is from before the latest charts. Run scripts/stat_sheet.py for him again.")
     intro, report = read_report(words, season)
     charts = {
-        "Performance": [playing_time_chart(sheet), production_chart(sheet), contact_chart(sheet),
-                        league_chart(sheet), discipline_chart(sheet)],
+        "Performance": [playing_time_chart(sheet), production_chart(sheet), contact_chart(sheet)],
+        "Batted Ball Profile": [league_chart(sheet)],
+        "Plate Discipline": [discipline_chart(sheet)],
         "Production by Pitch Type": [pitch_type_chart(sheet), location_chart(sheet)]}
     body = f'<div class="intro">{blocks(intro)}</div>' if intro.strip() else ""
     for name in sections(season):

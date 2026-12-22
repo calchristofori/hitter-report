@@ -78,7 +78,7 @@ Expected stats are the better barometer of performance because they get at funda
 	- xISO should line up with EV90. A high EV90 with a low xISO means power that isn't playing, usually because it is on the ground.
 	- xISO does not account for the direction of the ball. If actual ISO runs above or below it, check how often he pulls the ball in the air.
 
-**Batted Ball Profile**
+#### Batted Ball Profile
 - Key Metrics
 	- EV90, median launch angle, launch angle SD, air%
 	- Pull%, center%, oppo%, HR pulled in the air
@@ -89,7 +89,7 @@ Expected stats are the better barometer of performance because they get at funda
 	- Median launch angle shows the trajectory he tends to hit the ball at, and launch angle SD shows how much his launch angles vary, not how much contact he makes. A high percentile means a tight spread and a low one means a wide spread, so say which in words.
 	- Include home/road only if there is a notable gap. If the wOBA gap is much bigger than the xwOBA gap, some of it may not hold. Do not claim the park caused it.
 
-**Plate Discipline**
+#### Plate Discipline
 - Key Metrics
 	- Swing%, first-pitch swing%, IZ-Swing%, chase%, whiff%
 	- % of PA that get to 2K, % of PA that get to advantage counts (2-0, 3-0, 3-1)

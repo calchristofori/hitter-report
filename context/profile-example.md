@@ -28,7 +28,7 @@ The power shows up against both sides, but is at its best vs LHP. His .320 xISO 
 
 ![[Pasted image 20261219144752.png]]
 
-**Batted Ball Profile**
+#### Batted Ball Profile
 
 Contreras is among the top of the league in how he impacts the baseball, with an EV90 in the 95th percentile at nearly 109 MPH. That has been a constant, ranking in the 92nd percentile or better in each of the past three seasons.
 
@@ -40,7 +40,7 @@ His production played especially well at Fenway. Contreras had a .438 wOBA at ho
 
 ![[Pasted image 20261219151746.png]]
 
-**Plate Discipline**
+#### Plate Discipline
 
 Contreras is neither aggressive nor passive in terms of overall swing frequency, consistently ranking slightly ahead of the median. Though he is aggressive early, with a first-pitch swing rate in the 78th percentile.
 
