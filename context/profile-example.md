@@ -97,6 +97,7 @@ The first thing to watch is velocity, where his results have fallen two years in
 
 - **Sources:** MLB Stats API (Statcast pitch-by-pitch and rosters), FanGraphs (wRC+), and Baseball Savant (sprint speed). Regular season only.
 - **House numbers:** xwOBA, xBA, xSLG, and xISO come from a house model based on exit velocity and launch angle. wOBA uses house weights and is not adjusted for ballpark. IL and service days are estimates. These may not match public sources exactly.
+- **Derived from pitch-by-pitch data:** most other numbers, such as swing rates, chase%, whiff%, EV90, launch angle, spray direction, and results by pitch type, velocity, and location, are calculated here from Statcast pitch-by-pitch data. They may differ slightly from public sources such as Baseball Savant or FanGraphs.
 - **Percentiles:** compared to hitters with 300+ PA overall, 200+ vs RHP, or 100+ vs LHP, and three times that for the 3-year look. A hitter needs 200 PA to be ranked, or 100 against one side, and double that for the 3-year look. Results by pitch type need 50 PA. 99 is best, except for style stats like swing% and pull%, where it just means high. For whiff%, chase%, K%, and launch angle spread, lower is better, so 99 means the lowest.
 - **Pitch types:** cutters count as fastballs and sweepers as breaking balls. The velocity split is four-seamers and sinkers only.
 - **Strike zone:** MLB's zone was redefined in 2026, so percentiles compare better across seasons than raw rates.
