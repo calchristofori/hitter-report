@@ -53,6 +53,18 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-20 | Story | Overstated wording | Style: "Pull-heavy in 2026 (65th percentile)" | 65th is only modestly above average, and his 3-year pull% is the 21st | "Pulled more in 2026: 46.7% pull% (65th percentile)" | Final read |
 | 12-20 | Story | Missing number in bullet | Three bullets gave a percentile with no value (launch angle spread, fastball xwOBA, swing%) | Every bullet needs a number and its percentile | Added 27.3°, .314 and 55.7% | Final read |
 | 12-20 | Story | Unclear season | "The league xwOBA for right-handed hitters is .327 against them", in a sentence on the 3-year look | The labeler took .327 as a 3-year number; it is 2026 | "In 2026, right-handed hitters as a group had a .327 xwOBA against them" | Number check |
+| 12-22 | McGonigle | Claim the data doesn't back | Lefty mark "reads as a typical same-side split" | The .304 vs LHP is typical (league .302), but the split isn't: his RHP-LHP gap is 89 points of xwOBA against 36 for left-handed hitters as a group (.338 vs .302) | "A typical same-side mark" | Reviewer |
+| 12-22 | McGonigle | Contradiction | "Lofted contact" (Batted Ball and Style), with Contact a strength backed by whiff rate | Two meanings of contact: trajectory vs how often he hits the ball | "Lofted balls" / "Lofted batted balls" | Reviewer |
+| 12-22 | McGonigle | Claim the data doesn't back | "He seldom chases" breaking balls or offspeed | Offspeed chase is 25.5% (83rd): less than most, not seldom | "He chases both less than most" | Reviewer |
+| 12-22 | McGonigle | Missing number in bullet | All three Style bullets gave percentiles with no values | Every bullet needs a number and its percentile | Added 42.9%, 23.7%, 21.0°, 66.2%, 41.1% and 32.6% | Reviewer |
+| 12-22 | McGonigle | Claim the data doesn't back | "Only 10 of his 18 HR were pulled in the air" | 10 of 18 is more than half, and the sheet has no league share to call it low | Dropped "only" | Reviewer |
+| 12-22 | McGonigle | Fluff | "2026 is his only season on the sheet" | Readers don't know about the stat sheet | "With only 2026 to go on" | Final read |
+| 12-22 | McGonigle | Overstated wording | "Elite zone control and contact" | Chase rate (97th) earns elite; contact (89th whiff, 87th K%) is strong, not elite. Reviewer's doubt | "Elite zone control and strong contact" | Final read |
+| 12-22 | McGonigle | Claim the data doesn't back | "Selective on the first pitch (35th)" | 35th is only a bit below average. Reviewer's doubt | "Swings at the first pitch a bit less than average (28.6%, 35th)" | Final read |
+| 12-22 | McGonigle | Claim the data doesn't back | "Rarely expands", "seldom chases", "rarely misses" fastballs | 19.2% chase and 9.9% whiff are low for the league, not rare. Reviewer's doubt (first two) | "Chases less than almost anyone", "chases so little", "whiff rate on them is low" | Final read |
+| 12-22 | McGonigle | Missing number in bullet | Zone control and Contact strengths gave percentiles with no value | Every bullet needs a number and its percentile | Added 19.2% chase and 16.2% whiff | Final read |
+| 12-22 | McGonigle | Unclear number | "The 502 needed to qualify"; "no gap larger than 2 points on any pitch type" | Both true, but the check can't read them | "The 502 PA needed to qualify"; "close to other left-handed hitters' on every pitch type" | Number check |
+| 12-22 | McGonigle | Rookie not named | "With only 2026 to go on, his 129 wRC+ ... has no career norm to measure against yet" | He's a rookie: say so, and rank the wRC+ against the league instead of pointing at missing history. Asked for after review | "2026 was his rookie season. His 129 wRC+ ranked 34th" | Claude |
 
 ## Rules that came from fixes
 
@@ -63,7 +75,7 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 3 | Softer language for weaknesses | Context note | Held mostly: Rutschman and Isbel still needed small fixes |
 | 4 | No strength, weakness or style point contradicts another, or the sections above | Writing rules | 12-20: 1 of 2. Isbel came out clean. Mead repeated the same slip. Later: Kelly clean, De La Cruz had one ("contact") |
 | 5 | Launch angle SD is about how much his launch angles vary, not how much contact he makes | Context note | 12-20: held once, De La Cruz |
-| 6 | Before using a strong word like "rarely" or "depends on", look up the stat that would prove it wrong | Writing rules | 12-20: didn't hold. De La Cruz's draft still had 3 |
+| 6 | Before using a strong word like "rarely" or "depends on", look up the stat that would prove it wrong | Writing rules | 12-20: didn't hold. De La Cruz's draft still had 3. 12-22: didn't hold, McGonigle's had 3 ("rarely", "seldom") |
 | 7 | A stat from about the 40th to 60th percentile isn't a strength or weakness, and an above-average one is never a weakness | Context note | 12-20: held three times, Rice, Clement and Mead |
 | 8 | When a number changes, name the season it started from | Writing rules | 12-20: held twice, Rice and Clement |
 | 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part. Both drafts missed under 95 MPH |
