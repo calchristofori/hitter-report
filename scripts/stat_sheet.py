@@ -725,6 +725,7 @@ def build(conn, who, season):
                                   "who": f"{len(regulars)} hitters batting {me['bats']} with {REGULAR_PA}+ PA"},
         "by_pitch": by_pitch, "fastball_velocity": velocity,
         "service_time": service,
+        "career": rookie_status(conn, pid, season, service),
         **role(conn, pid, me["bats"], season, service, balls, counts),
         **extras(conn, pid, me["bats"], season),
         "checks": self_check(me, this_year, ptable, pid, season, batted.get(pid, nothing)),
@@ -854,6 +855,28 @@ def service_time(conn, pid, season):
                         for r in rows]}
 
 
+ROOKIE_AB, ROOKIE_DAYS = 130, 45  # MLB: a rookie hasn't passed either in earlier seasons
+
+
+def rookie_status(conn, pid, season, service):
+    """His MLB debut, and whether he was a rookie this season. Days active include
+    September, which MLB doesn't count, so a borderline case can read as no rookie."""
+    row = conn.execute("SELECT mlb_debut_date d FROM players WHERE player_id=%s", (pid,)).fetchone()
+    debut = row and row["d"]
+    if not debut:
+        return None
+    first = int(str(debut)[:4])
+    if first == season:
+        return {"debut": str(debut), "rookie": True, "prior_ab": 0, "prior_days_active": 0}
+    if first < 2015:  # earlier seasons aren't in the season tables
+        return {"debut": str(debut), "rookie": False}
+    ab = conn.execute("SELECT coalesce(sum(ab), 0)::int n FROM batter_season WHERE batter_id=%s AND split='all' "
+                      "AND season < %s", (pid, season)).fetchone()["n"]
+    days = sum(r["days_active"] or 0 for r in (service or {}).get("seasons", []) if r["season"] < season)
+    return {"debut": str(debut), "rookie": ab <= ROOKIE_AB and days <= ROOKIE_DAYS,
+            "prior_ab": ab, "prior_days_active": days}
+
+
 def finer(rows):
     """Small cuts of one season: show a rate only when its own sample is big enough."""
     r = pitch_rates(rows)
@@ -951,10 +974,23 @@ def extra_tables(d):
     return out
 
 
+def career_line(d):
+    c, season = d.get("career"), d["season"]
+    if not c:
+        return []
+    if not c["rookie"]:
+        return [f"MLB debut: {c['debut']}.", ""]
+    if not c["prior_ab"] and not c["prior_days_active"]:
+        return [f"MLB debut: {c['debut']}. **Rookie in {season}**: his first season in the majors.", ""]
+    return [f"MLB debut: {c['debut']}. **Rookie in {season}**: {c['prior_ab']} AB and {c['prior_days_active']} days "
+            f"active before it, under MLB's {ROOKIE_AB} AB and {ROOKIE_DAYS} days.", ""]
+
+
 def readable(d):
     p = d["player"]
     out = [f"# {p['name']}, {d['season']}", "",
            f"{p['team']} · {p['position']} · age {p['age']} · bats {p['bats']}, throws {p['throws']}", "",
+           *career_line(d),
            f"**{d['pa']} PA** ({d['sample']}) · {d['batted_balls']} batted balls · regular season "
            f"through {d['regular_season_through']}", "",
            f"Percentiles are in parentheses, against {d['compared_with']}. A star marks style stats, "

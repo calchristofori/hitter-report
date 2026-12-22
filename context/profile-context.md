@@ -22,6 +22,7 @@ Expected stats are the better barometer of performance because they get at funda
 
 **3-Year Look**
 - Use it to understand how the hitter has performed over a larger sample, and whether this season is in line with it.
+- A rookie has little or no time in the majors before this season, so leave the 3-year look out.
 - A finding is stronger when the season and the 3-year look agree. If they do not, describe it as a result from this season.
 
 **Sample Size**
@@ -43,6 +44,7 @@ Expected stats are the better barometer of performance because they get at funda
 - Context
 	- Give a biographical overview of the hitter, including his age, position, and team.
 	- Put the current season's wRC+ in context with his career. Is this his norm, a peak, or a decline?
+	- If the stat sheet marks him a rookie, say so up front: it's his first look in the majors. Put his wRC+ against the league (its rank) instead of a career, and never point out that there's no history to compare with.
 	- Provide a one or two line summary that best describes the hitter.
 
 #### Performance
