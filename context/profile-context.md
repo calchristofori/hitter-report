@@ -9,12 +9,17 @@ Expected stats are the better barometer of performance because they get at funda
 ## Guidance for Every Section
 
 **Voice**
-- Write like a front-office analyst explaining a hitter to a colleague: confident, direct, no fluff.
-- Open with the verdict, then support it.
-- Use scouting language naturally: impact, damage, hit tool, expand the zone.
-- Use strong words for strengths only when the percentile earns them, and put the caveat in the same sentence.
-- Use softer language for weaknesses. Describe the skill or the production, not the player: "limited power" or "his production was limited," never "unproductive," "one of the worst," or "a problem." Let the percentile show how far below average it is. Vary the wording ("modest," "light," "below average") so "limited" doesn't repeat.
-- Connect traits: show how one leads to the next.
+- The Contreras report (`profile-example.md`) is the standard. Match how it sounds: a confident, professional analyst who says what he thinks of the hitter and uses the numbers to back it up.
+- Conclusion first. Open each paragraph with what you conclude about the hitter, not with a stat. Then tie every number in the paragraph to that conclusion, with the links in the sentence: "as," "despite," "with," "paired with," "and with that comes."
+	- "The power drives his expected production more than the hit tool, as his xBA sits closer to the 67th percentile."
+	- "Velocity is where the fastball performance splits." The numbers for each side of the split follow.
+	- "Contreras is among the top of the league in how he impacts the baseball, with an EV90 in the 95th percentile at nearly 109 MPH."
+- One argument per paragraph, clear on one read. If a stat doesn't help make it, leave it out. Don't compare one of his rates to another of his rates.
+- Don't write a run of "his X ranked in the Yth percentile" sentences. The hitter is the subject, what he does is the verb, and the percentile is the support.
+- Stop when the argument is made. No sentence that repeats it, sums it up, teaches what a stat means, or advises anyone.
+- Professional, not cute: no slogans, neat contrasts, figures of speech or stacked scouting jargon.
+- Use strong words for strengths only when the percentile earns them. Use softer language for weaknesses, and describe the skill or the production, not the player: "limited power," never "unproductive," "one of the worst," or "a problem."
+- Hedge once, where the reading really is uncertain.
 
 **Handedness**
 - Is the hitter able to handle both LHP and RHP, or is he far better against one side? Hitters often have different performance profiles by handedness, and sometimes the batted ball profile changes too.
@@ -125,7 +130,7 @@ Expected stats are the better barometer of performance because they get at funda
 
 - Format
 	- Three groups, in order: Strengths, Weaknesses, Style
-	- 2-3 bullets for each, with a number and its percentile in every bullet
+	- 2-3 bullets for each, with a number or percentile in every bullet
 - Context
 	- This is the synthesis of how the hitter drives value. How do his swing decisions, contact, and batted ball profile combine to yield his xwOBA?
 	- Choose what matters most to his production, not just his highest and lowest percentiles. Everything here should already be supported in the sections above.

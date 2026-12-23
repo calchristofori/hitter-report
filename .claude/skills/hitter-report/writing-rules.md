@@ -11,6 +11,34 @@ a hand-written report on Willson Contreras. This file covers only the format and
 - Every fact in it is about Contreras. None of them goes in another hitter's report.
 - No fluff: no punchlines, slogans or drama, and no sentence that only sets up the next one.
 
+## Interpret, don't list
+The charts under each section already show the numbers. The words say what they mean.
+1. **Find the points first.** Before writing, list 5-7 findings about him: what's true, why it
+   matters to his production, and what it connects to. Keep the list in your notes, not in the report.
+2. **Give each paragraph one point,** with 2-3 numbers behind it. Work the numbers and what they
+   lead to into the same sentences. Don't walk down the stat sheet, and leave out a stat that
+   supports no point.
+3. **Give the value or the percentile, not both,** unless the reader needs the raw number. The
+   percentile is usually the one that says something.
+4. **Ask of each paragraph: what does this say that the chart doesn't?** If nothing, rewrite it.
+   Reviewers ask this too, and raise it as a doubt.
+5. **Don't comment on your own points.** Once the finding and its evidence are down, move on.
+
+Listing: "The chasing comes with a 31.8% whiff rate (12th). He reached an advantage count in 8.3% of
+PA (1st) and two strikes in 55.6% (69th)."
+Interpreting, from the example: "Despite Contreras' tendency to expand the zone, he is able to drive
+some on-base production by generating walks (11.0%, 76th percentile)."
+
+The voice is in the guide, under Voice. Before finishing, read each section next to the same section
+of the example. Rewrite any paragraph that opens with a stat instead of a conclusion, or that sounds
+flatter or more casual than the example. If deleting a sentence loses no information, delete it.
+
+Then check the length, and revise until it passes. If it's short, a finding is missing. If it's
+long, something is said twice:
+```bash
+.venv/bin/python scripts/check_style.py reports/<hitter's folder>
+```
+
 ## Format
 The page won't build without these headings, in this order:
 
@@ -34,7 +62,7 @@ Put `[chart]` on a line of its own where the example has an image: at the end of
 the three Performance parts, at the end of Batted Ball Profile and of Plate Discipline, after
 the results in Production by Pitch Type, and at the end of that section. That makes seven. Don't add tables.
 
-Use `- ` for bullets, one line each. Aim for 700-1,000 words, not counting headings or Data & Methods.
+Use `- ` for bullets, one line each. Aim for 900-1,200 words and 70-100 numbers, not counting headings or Data & Methods.
 
 ## Facts
 - Every number comes from his `stat-sheet.md`, or from subtracting two numbers on it.

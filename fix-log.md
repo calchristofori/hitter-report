@@ -133,3 +133,14 @@ a log without those hitters (`drafts/rule-test/review-*`). Giveaway examples wer
   described neutrally, as an early read on 101 PA
 - One run, on a hitter the rules were written from. The note still gives "power over contact" as a style example,
   which is how Rice's draft slipped
+
+**Voice rules on McGonigle, 12-23.** Five fresh drafts (`drafts/interpret-test/` to `drafts/interpret-test-5/`), to get the reports interpreting instead of listing.
+- The live report had 158 numbers in 960 words. The hand-written Contreras report has 83 in 1,158
+- Didn't work: scouting grades, a closing takeaway in each paragraph and a 1,100-word minimum (corny, padded), then a
+  long list of what to avoid (correct but flat)
+- Worked: the Contreras report as the standard for voice, and every paragraph opening with its conclusion. The last
+  version has 92 numbers in 1,106 words, and all 92 match
+- The final read still had to cut claims the sheet doesn't back, such as pitchers challenging him mostly with fastballs
+- Still open: most drafts blame direction for an ISO below xISO. His share of balls in the air that were pulled (30%) is about
+  the median (31%), so it explains little. The guide's Contact & Power note prompts it
+- One hitter so far, a rookie. The reviewer hasn't run with these rules
