@@ -241,3 +241,9 @@ a log without those hitters (`drafts/rule-test/review-*`). Giveaway examples wer
 - Launch angle spread was used to explain power or batting average in four of the seven, after it was cut from McGonigle.
   No rule covers it yet
 - "Selective" came back for De La Cruz and Isbel, who both let strikes go. Rule 4 isn't catching it
+
+**Position, 12-23.** The stat sheet copied MLB's one listed position. Now it uses every position FanGraphs lists when Statcast's
+fielding data backs one of them up, and MLB's otherwise. The sheet shows all three.
+- Changed three of the ten live reports: McGonigle 3B/SS (was SS), Mead 1B/3B (was 1B), Clement 2B/3B (was 2B)
+- Contreras stays 1B: FanGraphs still has him as a catcher, and Statcast doesn't back that up
+- No source here gives games or innings by position, so a report can't say how often he played one

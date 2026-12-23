@@ -154,6 +154,30 @@ def current_team(conn, pid, season, teams):
     return row["batting_team"] if row else teams
 
 
+def season_position(listed, statcast, fangraphs):
+    """Where he played that season. MLB lists one position per player, which can be out of date.
+
+    FanGraphs lists every position but can lag too, so it's used only when Statcast's
+    fielding data, which doesn't cover catchers, backs up one of them. Otherwise MLB's stands.
+    """
+    if not statcast or not fangraphs:
+        return listed
+    spots = fangraphs.split("/")
+    if statcast in {"LF", "CF", "RF"}:
+        spots = [statcast if s == "OF" else s for s in spots]
+    return "/".join(spots) if statcast in spots else listed
+
+
+def positions(conn, pid, season, listed):
+    def one(table, column, key):
+        row = conn.execute(f"SELECT {column} AS pos FROM {table} WHERE season=%s AND {key}=%s LIMIT 1",
+                           (season, pid)).fetchone()
+        return row["pos"] if row else None
+    statcast, fangraphs = one("fielding_oaa", "pos", "player_id"), one("fangraphs_batting", "position", "mlbamid")
+    return {"position": season_position(listed, statcast, fangraphs),
+            "position_sources": {"MLB": listed, "Statcast fielding": statcast, "FanGraphs": fangraphs}}
+
+
 def find_hitter(conn, name, season, pid=None):
     rows = conn.execute(
         "SELECT batter_id, name, teams, pos, age, bats, throws, pa, sprint_speed "
@@ -711,7 +735,8 @@ def build(conn, who, season):
                         (season,)).fetchone()["d"]
     service = service_time(conn, pid, season)
     return {
-        "player": {"id": pid, "name": who["name"], "team": current_team(conn, pid, season, who["teams"]), "teams": who["teams"], "position": who["pos"],
+        "player": {"id": pid, "name": who["name"], "team": current_team(conn, pid, season, who["teams"]), "teams": who["teams"],
+                   **positions(conn, pid, season, who["pos"]),
                    "age": who["age"], "bats": who["bats"], "throws": who["throws"],
                    "sprint_speed": None if who["sprint_speed"] is None else float(who["sprint_speed"])},
         "season": season, "regular_season_through": str(last),
@@ -988,6 +1013,8 @@ def readable(d):
     p = d["player"]
     out = [f"# {p['name']}, {d['season']}", "",
            f"{p['team']} · {p['position']} · age {p['age']} · bats {p['bats']}, throws {p['throws']}", "",
+           "Position by source: " + ", ".join(f"{k} {v or 'n/a'}" for k, v in p["position_sources"].items())
+           + ". None of them says how often he played it.", "",
            *career_line(d),
            f"**{d['pa']} PA** ({d['sample']}) · {d['batted_balls']} batted balls · regular season "
            f"through {d['regular_season_through']}", "",
