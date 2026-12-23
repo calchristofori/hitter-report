@@ -158,9 +158,11 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-23 | Anthony | Unclear wording | Whiff rate against 95+ MPH "was well below average" | Reads as few whiffs. He whiffed more than most (11th percentile in 2025, 23rd in 2026) | "Whiffed against 95+ more than most hitters" | Reviewer |
 | 12-23 | Anthony | Claim the data doesn't back | "Secondary pitches are where he can be beat" | His xwOBA against off-speed was the 72nd percentile over two seasons (99 PA) | "The issue with secondary pitches is contact", with the off-speed xwOBA added | Reviewer |
 | 12-23 | Anthony | Claim the data doesn't back | "A left fielder" | Only MLB's listing says LF. FanGraphs has DH/OF and Statcast fielding has no row for him | "An outfielder" | Final read |
-| 12-23 | Anthony | Overstated | "High-end exit velocities" | His EV90 is in the 82nd percentile: strong, not the top of the league | "Strong exit velocities" | Final read |
+| 12-23 | Anthony | Overstated wording | "High-end exit velocities" | His EV90 is in the 82nd percentile: strong, not the top of the league | "Strong exit velocities" | Final read |
 | 12-23 | Anthony | Unclear number | "Debuted on June 9, 2025" | The number check can't look up a date | "Debuted during the 2025 season" | Final read |
 | 12-23 | Anthony | Unclear number | "90th percentile in 2026 and the 97th across the two seasons, with a 108.9 MPH EV90" | The EV90 is from 2026, but it reads as the two-season mark (108.5) | "The 90th in 2026, when he paired a 108.9 MPH EV90" | Number check |
+| 12-23 | Anthony | Claim the data doesn't back | "The mix is close to standard", in the two-strike paragraph | The numbers cover every count, not two strikes, and the 21st and 78th aren't close to the median | "Across all counts, he saw slightly fewer fastballs" | Cal |
+| 12-23 | Anthony | Small sample not flagged | Breaking ball whiff rate "in the 10th percentile", as a weakness | That's 80 PA in 2026, an early read. The two-season mark is on 166 PA | "11th percentile across the two seasons" | Cal |
 
 ## Rules that came from fixes
 
@@ -264,3 +266,12 @@ fielding data backs one of them up, and MLB's otherwise. The sheet shows all thr
 
 **Negative numbers in the check, 12-23.** Anthony's -1.5° launch angle was read as 1.5 and marked wrong. The checker now keeps
 the minus sign, and a wrong or missing one still fails. The other ten reports still match.
+
+**Reviewer reads the example and checks flow, 12-23.** Tested on Anthony's original draft, in a copy with no git history.
+- About as many changes as the first review: 81 words cut and 82 added, against 71 and 72. No paragraph was rewritten whole
+- New catches: all-count pitch mix inside the two-strike paragraph, a misplaced launch angle spread sentence, a weakness
+  bullet resting on 80 PA, and the fastball EV90 with no clear season, which the number check had caught before
+- Missed four the first review fixed: "a long stay" on the IL, "very little chase", OPS vs. LHP with no starting season,
+  and "the power he does show"
+- One run each, so some of this is chance. An earlier run was thrown out: the reviewer saw the old fixes through `git diff`.
+  Test in a copy with no git history
