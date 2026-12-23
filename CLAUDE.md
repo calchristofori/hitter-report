@@ -24,6 +24,7 @@ no API key.
 - `scripts/`: code for steps 1, 5 and 6, and `publish.py`
 - `template/`: the HTML page
 - `reports/`: finished reports, kept local
+- `examples/`: one hitter's stat sheet and report, public as a sample
 - `docs/`: the public site (GitHub Pages): only pages that passed the number check
 - `fix-log.md`: every fix made to a draft, and why. For the reviewer and final read, not the writer
 
@@ -36,7 +37,8 @@ no API key.
 ## Rules
 - Every number comes from the database, never from memory.
 - The database is read-only: use the `mlb_analyst` login and never write.
-- No secrets or data in git. The one exception: finished pages in `docs/`, which go there
-  only through `scripts/publish.py`, and only when the user asks to publish.
+- No secrets or data in git, with two exceptions: finished pages in `docs/`, which go there
+  only through `scripts/publish.py`, and only when the user asks to publish; and the one sample
+  in `examples/`. Don't add another hitter to it unless the user asks.
 - Build one milestone at a time. The plan and build log are in
   `~/mlb-brain` (`docs/hitter-report-brief.md`, `BUILD_LOG.md`).

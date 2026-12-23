@@ -56,4 +56,13 @@ opens in any browser. The design is in `template/report.html`.
 
 Rebuilds the page and copies it to `docs/`, then updates `docs/index.html`. It refuses a
 report whose text hasn't passed the number check. Commit and push `docs/` to put it online
-at https://calchristofori.github.io/hitter-report/. Stat sheets and drafts stay in `reports/`.
+at https://calchristofori.github.io/hitter-report/. Stat sheets and drafts stay in
+`reports/`, which isn't in this repo.
+
+## A sample
+
+`examples/roman-anthony-2026/` has the two main files for one hitter:
+- `stat-sheet.md`: what the writer starts from
+- `report.md`: the finished text, after review and the number check
+
+The [finished page](https://calchristofori.github.io/hitter-report/roman-anthony-2026.html) is built from them.
