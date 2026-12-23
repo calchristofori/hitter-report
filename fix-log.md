@@ -59,6 +59,11 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-22 | McGonigle | Missing number in bullet | Zone control and Contact strengths gave percentiles with no value | Every bullet needs a number and its percentile | Added 19.2% chase and 16.2% whiff | Final read |
 | 12-22 | McGonigle | Unclear number | "The 502 needed to qualify"; "no gap larger than 2 points on any pitch type" | Both true, but the check can't read them | "The 502 PA needed to qualify"; "close to other left-handed hitters' on every pitch type" | Number check |
 | 12-22 | McGonigle | Rookie not named | "With only 2026 to go on, his 129 wRC+ ... has no career norm to measure against yet" | He's a rookie: say so, and rank the wRC+ against the league instead of pointing at missing history. Asked for after review | "2026 was his rookie season. His 129 wRC+ ranked 34th" | Claude |
+| 12-23 | McGonigle | Claim the data doesn't back | "The challenge comes mostly with fastballs" | Breaking balls are in the zone as often (86th percentile vs 82nd) | "The fastballs and breaking balls he gets are often in the zone" | Final read |
+| 12-23 | McGonigle | Claim the data doesn't back | A tight launch angle spread "helps him get to an above-average xISO" | The sheet doesn't show that link | Cut | Final read |
+| 12-23 | McGonigle | Overstated wording | Power "mostly limited to RHP"; left-handed breaking balls "gave him the most trouble" | 71% of his PA were vs RHP, and other splits are too small to compare | "At its best against RHP"; "harder for him to handle" | Final read |
+| 12-23 | McGonigle | Fluff | "So pitchers have a hard time getting a fastball past him"; "Velocity did not slow him down"; "in his first look at major league pitching" | Repeats the point, or commentary | Cut or reworded | Final read |
+| 12-23 | McGonigle | Unclear number | "Debuted on March 26"; "the 502 needed to qualify" | True, but the check can't read them | Date cut; "the 502 PA needed to qualify" | Number check |
 
 ## Rules that came from fixes
 
