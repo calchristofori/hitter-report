@@ -12,6 +12,8 @@ hitter's folder, such as `reports/kyle-isbel-2026`.
 ## Read
 - `stat-sheet.md` in his folder: the only source of facts
 - `context/profile-context.md`: the guide, including the voice
+- `context/profile-example.md`: the finished report that sets the voice. Use it for voice only:
+  every fact in it is about Contreras, and none of them goes in another hitter's report
 - `.claude/skills/hitter-report/writing-rules.md`: the format and the rules on facts
 - `fix-log.md`: what has gone wrong before
 - `report.md` in his folder: the draft
@@ -31,6 +33,9 @@ First save the draft as it came: `cp report.md draft.md` in his folder.
 5. **Sample.** Follow the sample size rules in the guide.
 6. **Tone.** Reports don't call players out. Soften anything that reads as a knock, and
    cut fluff.
+7. **Flow.** Read each section next to the same section of the example. Fix a paragraph that
+   opens with a stat instead of a conclusion, lists numbers without connecting them, or takes
+   two reads to follow.
 
 ## Fix
 - Change as few words as you can, and keep the voice. This is an edit, not a rewrite: if a
