@@ -145,6 +145,8 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-23 | Isbel | Small sample as a strength | 2026 whiff rate against 95+ MPH, an early read at 62 PA | The 3-year number says the same on 205 PA. Reviewer's doubt | 3-year number | Final read |
 | 12-23 | Rutschman | Unclear number | xwOBA vs RHP in the 66th percentile in 2025 "and held there in 2026" | It was the 65th in 2026 | Both numbers given | Number check |
 | 12-23 | Rutschman | Unclear number | xBA and xSLG "both just under the 60th percentile" | True (58th and 59th), but loose | Both numbers given | Number check |
+| 12-23 | McGonigle | Claim the data doesn't back | A "shortstop", and "an everyday shortstop from the start of his career" | The sheet has only MLB's listed position. Statcast fielding has him at 3B and FanGraphs at 3B/SS | "Infielder who played third base and shortstop", "everyday player" | Cal |
+| 12-23 | Mead | Claim the data doesn't back | A "first baseman" | That's MLB's listed position. Statcast fielding has him at 3B and FanGraphs at 1B/3B | "Corner infielder" | Cal |
 
 ## Rules that came from fixes
 
