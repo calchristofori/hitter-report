@@ -147,6 +147,20 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-23 | Rutschman | Unclear number | xBA and xSLG "both just under the 60th percentile" | True (58th and 59th), but loose | Both numbers given | Number check |
 | 12-23 | McGonigle | Claim the data doesn't back | A "shortstop", and "an everyday shortstop from the start of his career" | The sheet has only MLB's listed position. Statcast fielding has him at 3B and FanGraphs at 3B/SS | "Infielder who played third base and shortstop", "everyday player" | Cal |
 | 12-23 | Mead | Claim the data doesn't back | A "first baseman" | That's MLB's listed position. Statcast fielding has him at 3B and FanGraphs at 1B/3B | "Corner infielder" | Cal |
+| 12-23 | Anthony | Claim the data doesn't back | "A long stay" on the injured list | The sheet has 117 days in total, not whether it was one stay | "Time on the injured list" | Reviewer |
+| 12-23 | Anthony | Guess as fact | Whiffs and a low launch angle "keep the production from matching the impact" | States a cause as fact. Both were there in 2025 too, when his xwOBA was the 94th percentile | "Likely keep" | Reviewer |
+| 12-23 | Anthony | Season not named | OPS vs LHP "slipped to" .588; pull% "rose to the 74th percentile" | Didn't say where either started | "From a .770 OPS in 2025" (an early read at 98 PA); "from the 61st percentile in 2025" | Reviewer |
+| 12-23 | Anthony | Harsh wording | "The power he does show" | Reads as a knock | "His power" | Reviewer |
+| 12-23 | Anthony | Claim the data doesn't back | "Too much" of his impact is on the ground "to produce matching power" | In 2025 his median launch angle was lower (8.0°) with the same EV90 percentile, and his xISO was the 83rd percentile | "Much of it is on the ground, which likely limits his power", and the low trajectory "was not new" | Reviewer |
+| 12-23 | Anthony | Guess as fact | Trajectory "is a large part of the platoon gap", "so" his EV90 vs LHP "has produced little damage" | States a cause as fact | "Is likely a large part"; "came with limited damage" | Reviewer |
+| 12-23 | Anthony | Guess as fact | Deep counts become strikeouts "because" he whiffs; whiffs "feeding" his K% | States a cause as fact | "In part because"; "with a K%" | Reviewer |
+| 12-23 | Anthony | Overstated wording | "Very little chase" on fastballs | 19.4% is low for the league (92nd percentile), not very little | "Little chase" | Reviewer |
+| 12-23 | Anthony | Unclear wording | Whiff rate against 95+ MPH "was well below average" | Reads as few whiffs. He whiffed more than most (11th percentile in 2025, 23rd in 2026) | "Whiffed against 95+ more than most hitters" | Reviewer |
+| 12-23 | Anthony | Claim the data doesn't back | "Secondary pitches are where he can be beat" | His xwOBA against off-speed was the 72nd percentile over two seasons (99 PA) | "The issue with secondary pitches is contact", with the off-speed xwOBA added | Reviewer |
+| 12-23 | Anthony | Claim the data doesn't back | "A left fielder" | Only MLB's listing says LF. FanGraphs has DH/OF and Statcast fielding has no row for him | "An outfielder" | Final read |
+| 12-23 | Anthony | Overstated | "High-end exit velocities" | His EV90 is in the 82nd percentile: strong, not the top of the league | "Strong exit velocities" | Final read |
+| 12-23 | Anthony | Unclear number | "Debuted on June 9, 2025" | The number check can't look up a date | "Debuted during the 2025 season" | Final read |
+| 12-23 | Anthony | Unclear number | "90th percentile in 2026 and the 97th across the two seasons, with a 108.9 MPH EV90" | The EV90 is from 2026, but it reads as the two-season mark (108.5) | "The 90th in 2026, when he paired a 108.9 MPH EV90" | Number check |
 
 ## Rules that came from fixes
 
@@ -247,3 +261,6 @@ fielding data backs one of them up, and MLB's otherwise. The sheet shows all thr
 - Changed three of the ten live reports: McGonigle 3B/SS (was SS), Mead 1B/3B (was 1B), Clement 2B/3B (was 2B)
 - Contreras stays 1B: FanGraphs still has him as a catcher, and Statcast doesn't back that up
 - No source here gives games or innings by position, so a report can't say how often he played one
+
+**Negative numbers in the check, 12-23.** Anthony's -1.5° launch angle was read as 1.5 and marked wrong. The checker now keeps
+the minus sign, and a wrong or missing one still fails. The other ten reports still match.

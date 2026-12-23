@@ -26,7 +26,7 @@ SHARES = {"share_of_pa": "Share of his PA against this pitcher hand",
           "regulars_share": "Share of PA against LHP for regulars who bat from his side"}
 WORDS = dict(zip("one two three four five six seven eight nine ten eleven twelve".split(), range(1, 13)))
 
-NUMBER = re.compile(r"(?<![\w.])(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|\.\d+)(?:st|nd|rd|th)?(?![\w])"
+NUMBER = re.compile(r"(?<![\w.])(?:(?<=[\s(])-)?(?:\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|\.\d+)(?:st|nd|rd|th)?(?![\w])"
                     r"|\b(?:" + "|".join(WORDS) + r")\b(?=(?: of (?:his|the|those))?(?: \d+)? HR\b)", re.I)
 # Names and cutoffs, not claims about him. The season words still matter: a label has to
 # carry the season, so a number under the wrong year fails.
