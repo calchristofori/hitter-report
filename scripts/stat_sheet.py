@@ -32,7 +32,7 @@ SHOW_PA_3YR = {"all": 400, "vs_rhp": 200, "vs_lhp": 200}
 PITCH_PA = 50         # results against a pitch group, in any span
 PITCH_RESULTS = {"woba", "xwoba", "ev90", "whiff_pct", "chase_pct"}
 REGULAR_PA = 502      # "regulars", for the normal share of PA against lefties
-EARLY_PA, FULL_PA = 100, 200
+EARLY_PA = 100
 GROUP_PITCHES = 200   # under this in a pitch group, use three seasons combined
 MIN_SWINGS = 50       # for velocity and by-hand whiff rates
 MIN_OUTSIDE = 50      # pitches off the plate, for by-hand chase rates
@@ -578,9 +578,7 @@ def weighted(rows, key, weight):
 
 
 def tier(pa):
-    if pa >= FULL_PA:
-        return "reliable"
-    return "early read" if pa >= EARLY_PA else "too small for conclusions"
+    return "reliable" if pa >= EARLY_PA else "early read"
 
 
 # ---------- the sheet ----------
@@ -997,7 +995,7 @@ def readable(d):
            "where high or low isn't good or bad.", "",
            f"He gets a percentile with {SHOW_PA['all']}+ PA overall or {SHOW_PA['vs_rhp']}+ against one side, "
            f"double that for three seasons, and {PITCH_PA}+ PA for results on a pitch type (full-season minimums). "
-           "Under 200 PA, a ranked number is still an early read.", ""]
+           f"Under {EARLY_PA} PA, a number is an early read, even if it is ranked.", ""]
     titles = {"role": "Role and performance", "batted_ball": "Batted ball",
               "production": "Expected production", "discipline": "Plate discipline"}
     for key, title in titles.items():

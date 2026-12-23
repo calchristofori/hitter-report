@@ -64,6 +64,87 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 12-23 | McGonigle | Overstated wording | Power "mostly limited to RHP"; left-handed breaking balls "gave him the most trouble" | 71% of his PA were vs RHP, and other splits are too small to compare | "At its best against RHP"; "harder for him to handle" | Final read |
 | 12-23 | McGonigle | Fluff | "So pitchers have a hard time getting a fastball past him"; "Velocity did not slow him down"; "in his first look at major league pitching" | Repeats the point, or commentary | Cut or reworded | Final read |
 | 12-23 | McGonigle | Unclear number | "Debuted on March 26"; "the 502 needed to qualify" | True, but the check can't read them | Date cut; "the 502 PA needed to qualify" | Number check |
+| 12-23 | Story | Claim the data doesn't back | Chased more "than in the prior two seasons and hit the ball with less impact" | Reads as less impact than both seasons, but his EV90 was lower in 2024 (99.7 MPH vs 103.2) | "Less impact than in 2025" | Reviewer |
+| 12-23 | Story | Claim the data doesn't back | Low trajectory "despite a fairly tight launch angle spread" | A tight spread doesn't work against a low trajectory, so there is no contrast | "And a fairly tight launch angle spread" | Reviewer |
+| 12-23 | Story | Claim the data doesn't back | The expansion "puts him behind in counts" | His two-strike rate didn't move (55.7% in 2025, 55.6% in 2026). What fell was advantage counts (12.5% to 8.3%) | "Comes with fewer favorable counts" | Reviewer |
+| 12-23 | Story | Guess as fact | The chasing "helped lift his K%" | States a cause as fact | "Likely helped lift" | Reviewer |
+| 12-23 | Story | Claim the data doesn't back | "Velocity does not explain the drop" | True of whiffs, but his xwOBA against 95+ fell too (.320 in 2025 to .257), more than under 95 (.348 to .305) | "Velocity alone does not explain the drop" | Reviewer |
+| 12-23 | Story | Claim the data doesn't back | Pitchers did not use the low and away breaking ball "to do it", meaning with two strikes | The 22.3% vs 24.5% covers every count, not two strikes | "Overall, they did not lean on" | Reviewer |
+| 12-23 | Story | Claim the data doesn't back | "The power held up slightly better than the batting average" | True of expected percentiles only. By actual results it reverses (ISO 14th, AVG 30th). Reviewer's doubt | "His power was limited in both expected and actual terms" | Final read |
+| 12-23 | Story | Guess as fact | The road line "leaned on a .367 BABIP" | States a cause as fact. Reviewer's doubt | "A .367 BABIP likely helped the road line" | Final read |
+| 12-23 | Story | Harsh wording | "Struggled most at home" | Reads as a knock. Reviewer's doubt | "Production was most limited at home" | Final read |
+| 12-23 | Story | Fluff | "Offer little relief", "holding it up", "traded all-fields impact", "pull him off the plate", "leaned on spin" | Figures of speech | Said plainly | Final read |
+| 12-23 | Story | Fluff | The gap between his in-zone swing and chase rates, after both were given | Says the same thing twice | Cut | Final read |
+| 12-23 | Story | Unclear number | "The second-lowest mark of his 11 seasons" | True, but the check can't read a count of seasons | "The second-lowest mark of his career" | Number check |
+| 12-23 | Story | Wrong number | Whiff rate "near 30% in each of the past three seasons" | It was 31.8% in 2026 | "Between 29% and 32%" | Number check |
+| 12-23 | Story | Unclear number | Right-handed regulars "were 16 points better against LHP" | True, but the check misread the gap | ".327 xwOBA against LHP and .311 against RHP" | Number check |
+| 12-23 | Story | Early read overused | 190, 136, 130 and 131 PA called early reads | Cal's call: only under 100 PA is an early read | Labels cut | Cal |
+| 12-23 | McGonigle | Early read overused | 158, 156 and 117 PA called early reads | Same (rule 13) | Labels cut | Cal |
+| 12-23 | Rice | Claim the data doesn't back | Direction "helps explain why his ISO ran 19 points ahead of his xISO" | In 2025 he pulled more balls in the air (92nd percentile vs 67th), and his ISO trailed his xISO by 29 points | Cut | Reviewer |
+| 12-23 | Rice | Claim the data doesn't back | Pitchers are "no longer counting on him to chase" with breaking balls | Breaking balls low and away, off the plate, rose too: 49th percentile in 2025 to 82nd. Same slip as his 12-20 draft | "Challenging him with spin more often" | Reviewer |
+| 12-23 | Rice | Claim the data doesn't back | "The results against 95+ MPH" slipped in 2026 | His xwOBA fell (.442 to .360), but his wOBA barely moved (.389 to .384) | "The expected production against 95+ MPH" | Reviewer |
+| 12-23 | Clement | Guess as fact | The wider launch angle spread and lower exit velocity "helps explain" the xBA drop | States a cause as fact; the sheet doesn't show the link | "Likely helps explain" | Reviewer |
+| 12-23 | Clement | Claim the data doesn't back | Breaking balls: chase rate rose from 2025 to 2026, and "with that came an xwOBA in the 6th percentile" | The xwOBA had already dropped before the chasing rose: 56th in 2024, 10th in 2025, 6th in 2026 | "Sat in the 6th percentile, after the 10th in 2025" | Reviewer |
+| 12-23 | Clement | Guess as fact | Chase rate "holds his BB% to the 2nd" | States a cause as fact | "Chase rate in the 1st percentile and BB% in the 2nd" | Reviewer |
+| 12-23 | Clement | Overstated wording | "Seldom in two-strike counts" | It's 35.0% of his PA: lowest percentile in the league, not seldom | "A low two-strike rate" | Reviewer |
+| 12-23 | Rutschman | Claim the data doesn't back | A tight launch angle spread "helps him get to average power" | The sheet doesn't show that link | "And his xISO still landed near average (55th percentile)" | Reviewer |
+| 12-23 | Rutschman | Claim the data doesn't back | "He rarely misses" | A 16.3% whiff rate is low for the league (89th percentile), not rare | "He misses far less than most hitters" | Reviewer |
+| 12-23 | Rutschman | Season not named | Two-strike fastballs in the zone "fell to the 9th percentile" | Didn't say where it fell from | "Fell from the 32nd percentile in 2025 to the 9th" | Reviewer |
+| 12-23 | Mead | Claim the data doesn't back | "The larger change came against RHP" | True of percentiles only. His xwOBA rose more against LHP (.302 in 2025 to .390) than RHP (.278 to .352) | "He improved against both sides in 2026" | Reviewer |
+| 12-23 | Mead | Claim the data doesn't back | Off-speed "has given him little trouble" | The whiff rate is the 96th percentile, but over the 3-year look his wOBA (56th) and chase rate (56th) are average. It's also 99 PA, with no early-read label | "He has made plenty of contact against off-speed", "in an early read of 99 PA" | Reviewer |
+| 12-23 | Mead | Contradiction | "Separating strikes from balls" as a weakness | He chases less than most (77th percentile). The gap is low because he takes strikes | "Swing decisions" | Reviewer |
+| 12-23 | De La Cruz | Claim the data doesn't back | "A more selective approach" in the Overview | In-zone swing minus chase is the 15th percentile: he lets strikes go too. Same slip as 12-20 | "A more patient approach" | Reviewer |
+| 12-23 | De La Cruz | Claim the data doesn't back | Tighter launch angle spread and harder EV90 help "explain the rise in xBA" | In 2024 the spread was just as tight (93rd percentile) with a 94th percentile EV90, and his xBA was the 39th | Cut | Reviewer |
+| 12-23 | De La Cruz | Guess as fact | He chases less "as a result" of swinging less | States a cause as fact | "He expands the zone less" | Reviewer |
+| 12-23 | De La Cruz | Claim the data doesn't back | "With those taken strikes he reached two strikes more often" | Two-strike rate was the 74th percentile in 2024 and 72nd in 2025, when he swung more. Same slip as 12-20 | "He again reached two strikes more often" | Reviewer |
+| 12-23 | De La Cruz | Guess as fact | Two-strike counts and whiffs "kept his K% high" | States a cause as fact | "Likely kept" | Reviewer |
+| 12-23 | De La Cruz | Claim the data doesn't back | Off-speed was "a new source of production" | His xwOBA against it was already the 68th percentile in 2025 | "A bigger source of production" | Reviewer |
+| 12-23 | De La Cruz | Guess as fact | "Pitchers work around his fastball damage" | Pitchers' reason is a reading. His fastball share was lower in 2025 (3rd percentile), when his xwOBA against them was the 59th | "Appear to work around" | Reviewer |
+| 12-23 | Kelly | Claim the data doesn't back | "His power depends on" pulling the ball in the air | True of his HR (31 of 36). His xISO vs LHP was the 78th percentile with pulled air% in the 26th. Same slip as 12-20 | "His home runs depend on" | Reviewer |
+| 12-23 | Kelly | Unclear number | "The 502 needed to qualify" | True, but the check can't read it | "The 502 PA needed to qualify" | Reviewer |
+| 12-23 | Kelly | Guess as fact | "A .413 BABIP helped this season" | States a cause as fact | "Likely helped" | Reviewer |
+| 12-23 | Kelly | Claim the data doesn't back | Breaking balls low and away "down from 34.3% in 2024", as a change in how he's pitched | Much of that drop is the comparison group's too (32.6% to 24.4%). What changed is that he went from above it to below it | "After he saw slightly more than those hitters did in 2024 (34.3% vs 32.6%)" | Reviewer |
+| 12-23 | Kelly | Claim the data doesn't back | Style: up the middle in 2026 "after ranking in the 9th in 2025" | Reads as new, but his center% was the 88th percentile in 2024. 2025 was the exception | "In two of the past three seasons", with 2026 and 2024 | Reviewer |
+| 12-23 | Rutschman | Claim the data doesn't back | "Makes up for modest impact with consistent launch angles" | His spread was also tight in 2024 (84th) with a 38th percentile xISO. Reviewer's doubt | "Pairs modest impact with" | Final read |
+| 12-23 | Rutschman | Overstated wording | "Slightly above-average", as his expected numbers have shown "for years" | wOBA was the 51st percentile, and the span is three seasons. Reviewer's doubt | "Average to slightly above-average", "in line with his expected numbers" | Final read |
+| 12-23 | Rutschman | Guess as fact | Patience and contact "keeps his production above average" | He had both in 2025, when his wRC+ was 92. Reviewer's doubt | "Helps support his production" | Final read |
+| 12-23 | Isbel | Guess as fact | His willingness to chase "leaves him with few walks" | States a cause as fact. His walk rate was already the 17th percentile in 2025, when his chase rate was average (45th) | "Likely leaves him" | Reviewer |
+| 12-23 | Isbel | Guess as fact | Direction "helps explain" ISO running ahead of xISO | 16 of 18 HR were pulled in the air, but his pulled air% is only the 25th percentile over the 3-year look | "May help explain" | Reviewer |
+| 12-23 | Isbel | Guess as fact | Less pull "leaves less room for power" | His xISO didn't fall with his pull% from 2025 to 2026 (.069 to .077), and all 6 HR in 2026 were still pulled | "Could leave less room" | Reviewer |
+| 12-23 | Isbel | Contradiction | "Selective" on strikes (Plate Discipline and Style), with swing decisions a weakness | Taking strikes while chasing isn't selective | "Passes on strikes" | Reviewer |
+| 12-23 | Isbel | Claim the data doesn't back | K% rose "as he reached two strikes more often" | That explains only part of it: he reached two strikes as often in 2024 (50.0%) with a 20.7% K%, against 22.9% in 2026 | "Partly as" | Reviewer |
+| 12-23 | Isbel | Claim the data doesn't back | "Fastballs were the biggest change in 2026" | His wOBA fell 35 points on fastballs but 76 on off-speed (.279 in 2025 to .203), in small samples | "His results against fastballs slipped in 2026" | Reviewer |
+| 12-23 | Isbel | Claim the data doesn't back | Pitchers have "gone after" him with fastballs | Fastball zone rate was the 14th percentile in 2026 | "Increasingly thrown Isbel fastballs" | Reviewer |
+| 12-23 | Isbel | Harsh wording | Pitchers "have little concern about the damage he does" on off-speed | Reads as a knock | "Are comfortable throwing them for strikes" | Reviewer |
+| 12-23 | Isbel | Small sample not flagged | Whiff rate against 95+ MPH in 2026 as a plain strength | It's 62 PA, under the 100 PA cutoff | "An early read at 62 PA" | Reviewer |
+| 12-23 | Rice | Overstated wording | He "gets to his power" through launch and pull more than exit velocity | True of 2026 only. In 2025 his EV90 was the 86th percentile and his spread the 57th. Reviewer's doubt | "In 2026, Rice got to his power" | Final read |
+| 12-23 | Rice | Guess as fact | "That combination turns above-average impact into home runs" | The sheet doesn't tie launch angle spread to HR. Reviewer's doubt | "Most of the home runs came to the pull side" | Final read |
+| 12-23 | Rice | Claim the data doesn't back | A tighter spread "may have covered for some of the lost exit velocity" | The sheet doesn't show that link | Given as separate facts | Final read |
+| 12-23 | Rice | Fluff | "Forces pitchers to come to him" | A figure of speech, and a cause the sheet doesn't show. Reviewer's doubt | "A patient hitter, particularly off the plate" | Final read |
+| 12-23 | Rice | Harsh wording | "The more realistic path to getting him out" | Reads as advice to pitchers. Reviewer's doubt | "Swing and miss is the larger concern" | Final read |
+| 12-23 | Rice | Overstated wording | Pitchers "appear wary" of his fastball damage | The fastballs he gets are in the zone more than most (76th percentile). Reviewer's doubt | "Suggests some respect", with the zone rate added | Final read |
+| 12-23 | Clement | Harsh wording | He "swings at so much off the plate... that the contact yields little" | Reads as a knock, and takes two reads | "Frequent chasing and limited exit velocity leave him with little beyond batting average" | Final read |
+| 12-23 | De La Cruz | Overstated wording | Batting average gains "just as important" as power | In points, xISO rose more (54) than xBA (23). Reviewer's doubt | "Also part of the breakout" | Final read |
+| 12-23 | De La Cruz | Overstated wording | Limits on breaking balls "come from the swing and miss" | His whiff rate was better in 2025 (38th) and his xwOBA was no better. Reviewer's doubt | "Come in part from" | Final read |
+| 12-23 | De La Cruz | Harsh wording | "The clearest way to get him out" | Reads as advice to pitchers | "The more limited part of his profile" | Final read |
+| 12-23 | De La Cruz | Overstated wording | "Only" 11 of 30 HR pulled in the air (two places) | The sheet has no league share to compare with. Reviewer's doubt | "Only" cut | Final read |
+| 12-23 | Mead | Overstated wording | "Power is what turned Mead into an above-average bat" | His walk rate and xBA rose about as much by percentile. Reviewer's doubt | "A major part of Mead's breakout" | Final read |
+| 12-23 | Mead | Overstated wording | "The damage came mostly" under 95 MPH | True of HR, but his xwOBA was about even (.410 under 95, .401 at 95+). Reviewer's doubt | "Most of his home runs" | Final read |
+| 12-23 | Mead | Claim the data doesn't back | A wide launch angle spread "may be part of why his batting average trails his power" | The sheet doesn't show that link. Reviewer's doubt | Cut | Final read |
+| 12-23 | Mead | Overstated wording | Patience on strikes "as much as" balls | Understated: in-zone swing rate went from the 54th to the 4th, chase from the 49th to the 77th. Reviewer's doubt | "Even more than balls" | Final read |
+| 12-23 | Mead | Claim the data doesn't back | Pitchers wanted "a chase he did not often give them" with two strikes | The sheet has no two-strike chase rate. Reviewer's doubt | Cut | Final read |
+| 12-23 | Kelly | Claim the data doesn't back | Pitchers "challenge" him because "his limited power lowers the cost of a mistake" | Only breaking balls in the zone rose. Fastballs fell, and the sheet doesn't show a reason. Reviewer's doubt | "More willing to throw him strikes with the pitch" | Final read |
+| 12-23 | Kelly | Claim the data doesn't back | His power against righties "went with" the lift to the pull side | Pulled air% vs RHP was 17.8% in 2026 and 18.3% over three seasons. Reviewer's doubt | Given as separate questions | Final read |
+| 12-23 | Kelly | Guess as fact | BB% slipped "as he chased more" | States a cause. Reviewer's doubt | "In a season when he also chased more" | Final read |
+| 12-23 | Kelly | Fluff | "Power backed up", "velocity takes away his damage" | Jargon. Reviewer's doubt | Said plainly | Final read |
+| 12-23 | Kelly | Harsh wording | "Doesn't have the raw impact to drive the ball out to all fields" | Reads as a knock | "Has modest raw impact" | Final read |
+| 12-23 | Isbel | Claim the data doesn't back | Direction "may help explain" his ISO running ahead of his xISO | His pulled air% is only the 25th percentile over three seasons. Reviewer's doubt | HR count kept, reason cut | Final read |
+| 12-23 | Isbel | Harsh wording | "Where he has the most trouble", "more playable" | The first reads as a knock, the second is jargon | "Far more limited against LHP", "more productive against RHP" | Final read |
+| 12-23 | Isbel | Claim the data doesn't back | xwOBA supports "part of" the home/road gap | 29 of the 40 points. Reviewer's doubt | "Most of" | Final read |
+| 12-23 | Isbel | Missing context | Contact against 95+ MPH, with no mention of strikeouts | His K% on those pitches was the 7th percentile. Reviewer's doubt | K% added | Final read |
+| 12-23 | Isbel | Small sample as a strength | 2026 whiff rate against 95+ MPH, an early read at 62 PA | The 3-year number says the same on 205 PA. Reviewer's doubt | 3-year number | Final read |
+| 12-23 | Rutschman | Unclear number | xwOBA vs RHP in the 66th percentile in 2025 "and held there in 2026" | It was the 65th in 2026 | Both numbers given | Number check |
+| 12-23 | Rutschman | Unclear number | xBA and xSLG "both just under the 60th percentile" | True (58th and 59th), but loose | Both numbers given | Number check |
 
 ## Rules that came from fixes
 
@@ -77,10 +158,11 @@ of fix means it's time for a rule (see `CLAUDE.md`). The writer doesn't read thi
 | 6 | Before using a strong word like "rarely" or "depends on", look up the stat that would prove it wrong | Writing rules | 12-20: didn't hold. De La Cruz's draft still had 3. 12-22: didn't hold, McGonigle's had 3 ("rarely", "seldom") |
 | 7 | A stat from about the 40th to 60th percentile isn't a strength or weakness, and an above-average one is never a weakness | Context note | 12-20: held three times, Rice, Clement and Mead |
 | 8 | When a number changes, name the season it started from | Writing rules | 12-20: held twice, Rice and Clement |
-| 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part. Both drafts missed under 95 MPH |
+| 9 | Early reads apply to results by pitch type too | Context note | 12-20: held in part, at the old cutoff of 200 PA. Both drafts missed under 95 MPH |
 | 10 | Use "contact" only for how often he hits the ball; "batting average" for xBA, "impact" for exit velocity | Writing rules | 12-20: held once, Mead |
-| 11 | The early-read tiers apply to every split, including home/road, and to 3-year numbers by their own PA | Context note | Not yet. From Clement, Rice and Story |
+| 11 | The early-read cutoff applies to every split, including home/road, and to 3-year numbers by their own PA | Context note | Not yet. From Clement, Rice and Story |
 | 12 | In a sentence about the 3-year look, name the season for any number from this season only | Writing rules | Not yet. From Story |
+| 13 | Only under 100 PA is an early read. It was 100-199 PA before 12-23, with no conclusions under 100 | Context note, stat sheet | 12-23: held mostly, seven fresh drafts. Two results under 100 PA had no label |
 
 ## Tests
 
@@ -149,3 +231,11 @@ a log without those hitters (`drafts/rule-test/review-*`). Giveaway examples wer
 - Still open: most drafts blame direction for an ISO below xISO. His share of balls in the air that were pulled (30%) is about
   the median (31%), so it explains little. The guide's Contact & Power note prompts it
 - One hitter so far, a rookie. The reviewer hasn't run with these rules
+
+**Rule 13 and the voice on seven veterans, 12-23.** Fresh writers redid Rutschman, Rice, Kelly, Mead, De La Cruz, Clement and Isbel.
+- Rule 13 held: nothing at 100 PA or more was called an early read. Two results under 100 PA had no label (Isbel's 62 PA
+  against 95+ MPH, Mead's 99 PA on off-speed). The reviewer caught both
+- All seven drafts passed the length check
+- Launch angle spread was used to explain power or batting average in four of the seven, after it was cut from McGonigle.
+  No rule covers it yet
+- "Selective" came back for De La Cruz and Isbel, who both let strikes go. Rule 4 isn't catching it

@@ -31,11 +31,9 @@ Expected stats are the better barometer of performance because they get at funda
 - A finding is stronger when the season and the 3-year look agree. If they do not, describe it as a result from this season.
 
 **Sample Size**
-- 200+ PA: read normally.
-- 100-199 PA: call it an early read and give the PA.
-- Under 100 PA: no conclusions from that season alone.
-- These apply to splits too, so vs LHP and 95+ MPH will often be early reads. So do results by pitch type, even though they are ranked from 50 PA.
-- The tiers apply to every split, including home/road, and to 3-year numbers by their own PA.
+- 100+ PA: read normally. Don't call it an early read.
+- Under 100 PA: call it an early read and give the PA.
+- This applies to every split, including home/road, velocity and results by pitch type (even though those are ranked from 50 PA), and to 3-year numbers by their own PA.
 
 ## Profile Structure & Context
 
